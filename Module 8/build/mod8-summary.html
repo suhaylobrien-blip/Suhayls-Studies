@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Module 8 — Financial Calculations &amp; Instrument Evaluations (Summarised Reference)</title>
+<link rel="stylesheet" href="pdf-house-style.css">
+<style>
+body{ line-height:1.42; }
+p{ margin:4px 0; }
+li{ margin:2px 0; }
+h3{ margin:11px 0 3px; }
+h4{ margin:9px 0 2px; }
+.sec{ margin:13px 0 9px; padding:8px 12px; }
+.card{ margin:7px 0; padding:11px 14px; }
+.card.tight{ padding:9px 12px; }
+.def,.note,.exam{ margin:7px 0; padding:9px 13px; }
+.formula{ margin:6px 0; padding:9px; font-size:10.5pt; }
+table{ margin:7px 0; }
+thead th{ padding:5px 8px; }
+tbody td{ padding:5px 8px; vertical-align:top; }
+.kv .row{ padding:5px 2px; }
+.grid2{ gap:8px; }
+.sheet{ padding:15mm 16mm 19mm; }
+.sheet.cover{ padding:16mm 16mm 20mm; }
+</style>
+</head>
+<body>
+
+<!-- ================= COVER ================= -->
+<section class="sheet cover">
+  <div class="brand">Novia One<span class="dot">.</span></div>
+  <div class="rule"></div>
+
+  <div style="height:50mm"></div>
+
+  <div class="pill">FMP · MODULE 8</div>
+  <div class="eyebrow" style="margin-top:16px">Occupational Certificate · Financial Markets Practitioner</div>
+  <div class="headline">Financial Calculations &amp;<br>Instrument Evaluations,<br><span class="g">at a glance.</span></div>
+  <p class="lead" style="max-width:150mm;margin-top:10px">A condensed, exam-ready reference for the whole module: every formula, the
+  worked example that goes with it, and the HP10bII+ keystrokes. It is taken from Novia's study guide and class deck and reduced to the
+  <b>formulas, conventions and traps</b> you are most likely to be tested on.</p>
+
+  <div style="height:12mm"></div>
+
+  <div class="card" style="max-width:150mm">
+    <div class="kv">
+      <div class="row"><span class="k">§1–2</span><span class="v">Time value of money &amp; annuities</span></div>
+      <div class="row"><span class="k">§3</span><span class="v">Money market instruments</span></div>
+      <div class="row"><span class="k">§4–6</span><span class="v">Day counts, PV &amp; yield, strips, interpolation, effective rates</span></div>
+      <div class="row"><span class="k">§7</span><span class="v">The bond market: price, YTM, accrued interest, duration, convexity</span></div>
+      <div class="row"><span class="k">§8</span><span class="v">Investment analysis: ratios, DuPont, valuation (DDM / Gordon)</span></div>
+      <div class="row"><span class="k">§9</span><span class="v">Portfolio management measures</span></div>
+      <div class="row"><span class="k">§10–12</span><span class="v">Financial planning, corporate &amp; structured finance</span></div>
+      <div class="row"><span class="k">§13</span><span class="v">Foreign exchange calculations</span></div>
+      <div class="row"><span class="k">§14</span><span class="v">Forwards, futures, short selling, margin &amp; options</span></div>
+      <div class="row"><span class="k">Appendix</span><span class="v">Formula sheet &amp; traps</span></div>
+    </div>
+  </div>
+
+  <div class="foot"><span>Novia One · FMP <b>Module 8 — Financial Calculations</b></span><span>Summarised Reference · for class</span></div>
+</section>
+
+<!-- ================= §1 TVM ================= -->
+<section class="sheet">
+  <div class="sec">§1 · Time value of money</div>
+
+  <div class="def">
+    <span class="term">Time value of money (TVM)</span> — money available now is worth more than the same amount in the future, because
+    of its potential earning capacity. “A rand received today is worth more than a rand received tomorrow.”
+  </div>
+
+  <table>
+    <thead><tr><th style="width:24%">Component</th><th>Meaning</th></tr></thead>
+    <tbody>
+      <tr><td><b>PV</b> · present value</td><td>Today’s worth of a future amount or stream of cash flows, at a given rate of return.</td></tr>
+      <tr><td><b>FV</b> · future value</td><td>The value of an amount today at a future date, including compound interest.</td></tr>
+      <tr><td><b>r / i</b> · interest rate</td><td>The rate money grows at per period, often tied to the SARB repo rate.</td></tr>
+      <tr><td><b>n / N</b> · periods</td><td>The number of compounding periods (years, half-years, months…).</td></tr>
+      <tr><td><b>PMT</b> · payment</td><td>A regular equal cash flow in an annuity (loan instalments, monthly savings).</td></tr>
+      <tr><td><b>m</b> · compounding frequency</td><td>Times per year interest is compounded: NACA m=1 · NACS m=2 · NACQ m=4 · NACM m=12 · weekly m=52 · NACD m=365.</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Single amounts</h3>
+  <div class="grid2">
+    <div class="card tight">
+      <h4>Future value</h4>
+      <div class="formula">FV = PV × (1 + r)<sup>n</sup></div>
+      <p><small>R10,000 at 8% for 5 years: 10,000 × 1.08<sup>5</sup> = <b>R14,693.28</b><br>
+      N = 5; I/YR = 8; PV = −10,000 → FV = 14,693.28</small></p>
+    </div>
+    <div class="card tight">
+      <h4>Present value</h4>
+      <div class="formula">PV = FV ÷ (1 + r)<sup>n</sup></div>
+      <p><small>R20,000 in 10 years at 6%: 20,000 ÷ 1.06<sup>10</sup> = <b>R11,168</b> (guide: R11,171)<br>
+      N = 10; I/YR = 6; FV = 20,000 → PV = −11,167.90</small></p>
+    </div>
+  </div>
+
+  <h3>Compounding m times a year, and continuously</h3>
+  <table>
+    <thead><tr><th style="width:26%"></th><th>m times per year</th><th>Continuous</th></tr></thead>
+    <tbody>
+      <tr><td><b>Future value</b></td><td>FV = PV × (1 + i/m)<sup>n×m</sup></td><td>FV = PV × e<sup>i×n</sup></td></tr>
+      <tr><td><b>Present value</b></td><td>PV = FV × (1 + i/m)<sup>−n×m</sup></td><td>PV = FV × e<sup>−i×n</sup></td></tr>
+      <tr><td><b>Effective rate (EIR)</b></td><td>EIR = (1 + i/m)<sup>m</sup> − 1</td><td>EIR = e<sup>i</sup> − 1</td></tr>
+      <tr><td><b>Quoted rate from EIR</b></td><td>i = m × [(1 + EIR)<sup>1/m</sup> − 1]</td><td>i = ln(1 + EIR)</td></tr>
+      <tr><td><b>Time needed (n)</b></td><td>n = ln(FV/PV) ÷ ln(1 + i) <small>(annual)</small></td><td>n = (1/i) × ln(FV/PV)</td></tr>
+      <tr><td><b>Rate needed (i)</b></td><td>i = (FV/PV)<sup>1/n</sup> − 1 <small>(annual)</small></td><td>i = (1/n) × ln(FV/PV)</td></tr>
+    </tbody>
+  </table>
+
+  <div class="exam">
+    <span class="t">Exam watch</span> The more frequently interest is compounded, the higher the future value. Continuous
+    compounding gives the highest FV of all.
+  </div>
+
+  <div class="foot"><span>Novia One · FMP <b>Module 8 — Financial Calculations</b></span><span>Summarised Reference · for class</span></div>
+</section>
+
+<!-- ================= §2 ANNUITIES ================= -->
+<section class="sheet">
+  <div class="sec">§2 · Annuities and perpetuities</div>
+
+  <table>
+    <thead><tr><th style="width:24%">Type</th><th>Definition</th></tr></thead>
+    <tbody>
+      <tr><td><b>Ordinary annuity</b></td><td>Equal payments at the <b>end</b> of each period (calculator in END mode).</td></tr>
+      <tr><td><b>Annuity due</b></td><td>Equal payments at the <b>beginning</b> of each period (calculator in BEGIN mode). Worth more than an
+      otherwise equal ordinary annuity, because every payment is one period earlier.</td></tr>
+      <tr><td><b>Deferred annuity</b></td><td>Payments start later. Value it as an ordinary annuity, then discount that value back to today.</td></tr>
+      <tr><td><b>Perpetuity</b></td><td>An infinite series of equal payments. PV = PMT ÷ r.</td></tr>
+    </tbody>
+  </table>
+
+  <div class="grid2">
+    <div class="card tight">
+      <h4>FV of an ordinary annuity</h4>
+      <div class="formula">FVA = PMT × [(1 + r)<sup>n</sup> − 1] ÷ r</div>
+      <p><small>R2,000 a year for 10 years at 7% = <b>R27,632.90</b>.<br>
+      Class deck: R100 for 5 years at 10% = <b>R610.51</b> (annuity due: R671.56).</small></p>
+    </div>
+    <div class="card tight">
+      <h4>PV of an ordinary annuity</h4>
+      <div class="formula">PVA = PMT × [1 − (1 + r)<sup>−n</sup>] ÷ r</div>
+      <p><small>Class deck: R100 for 5 years at 10% = <b>R379.08</b><br>
+      N = 5; I/YR = 10; PMT = 100 → PV = −379.08 (annuity due: −416.98)</small></p>
+    </div>
+    <div class="card tight">
+      <h4>PV of an annuity due</h4>
+      <div class="formula">PV = PMT × [1 − (1 + r)<sup>−n</sup>] ÷ r × (1 + r)</div>
+      <p><small>R5,000 a year for 8 years at 5% = <b>R33,931.86</b><br><span class="muted">(the guide prints R37,139.05 for this example; the formula gives R33,931.86)</span></small></p>
+    </div>
+    <div class="card tight">
+      <h4>Deferred annuity (class deck)</h4>
+      <p><small>R100 a year for 5 years, first payment at year 3, at 10%:<br>
+      Step 1: PV<sub>2</sub> = 379.08 (value one period before the first payment)<br>
+      Step 2: PV<sub>0</sub> = 379.08 ÷ 1.10<sup>2</sup> = <b>R313.29</b></small></p>
+    </div>
+  </div>
+
+  <h3>Uneven cash flows</h3>
+  <p><small>Discount each cash flow separately and add them up: R100, R200, R300 at 7% → 100/1.07 + 200/1.07<sup>2</sup> + 300/1.07<sup>3</sup> =
+  <b>R513.04</b>. Calculator: CF<sub>0</sub> = 0; CF<sub>1</sub> = 100; CF<sub>2</sub> = 200; CF<sub>3</sub> = 300; I = 7 → NPV = 513.04.</small></p>
+
+  <h3>The TVM decision tree</h3>
+  <table>
+    <thead><tr><th style="width:30%">Situation</th><th>Use</th></tr></thead>
+    <tbody>
+      <tr><td><b>Simple interest</b></td><td>Interest = Amount × i × n, with n = actual day count ÷ year. Used for money market instruments under a year.</td></tr>
+      <tr><td><b>Lump sum / unequal payments</b></td><td>FV / PV / i / n of each cash flow.</td></tr>
+      <tr><td><b>Equal payments, end of period</b></td><td>Ordinary annuity. Accumulating → FV; depleting → PV.</td></tr>
+      <tr><td><b>Equal payments, start of period</b></td><td>Annuity due. Multiply the ordinary result by (1 + r).</td></tr>
+    </tbody>
+  </table>
+
+
+  <div class="foot"><span>Novia One · FMP <b>Module 8 — Financial Calculations</b></span><span>Summarised Reference · for class</span></div>
+</section>
+
+<!-- ================= §3 MONEY MARKET ================= -->
+<section class="sheet">
+  <div class="sec">§3 · Money market instruments</div>
+  <p><small>Short-term debt, usually issued for less than a year. It provides liquidity to the financial system and relatively low-risk
+  returns. Marketable instruments can be bought and sold to a third party. Savings deposits, personal loans and mortgages are
+  non-marketable.</small></p>
+
+  <table>
+    <thead><tr><th style="width:20%">Instrument</th><th style="width:34%">Key features</th><th>Calculation · worked example</th></tr></thead>
+    <tbody>
+      <tr><td><b>Treasury bills</b></td><td>Issued by the SARB for government · 91, 182 or 364 days · zero-coupon, issued at a discount.</td>
+      <td>Discount yield = (Face − Price) ÷ Face × 365 ÷ days<br><small>R1m bill bought at R980,000, 182 days → <b>4.01%</b></small></td></tr>
+      <tr><td><b>NCDs</b></td><td>Issued by banks · fixed maturity · tradeable in the secondary market · interest-bearing.</td>
+      <td>Accrued interest = Principal × rate × days ÷ 365<br><small>R500,000 at 7% for 90 days → <b>R8,630.14</b></small></td></tr>
+      <tr><td><b>Call money &amp; term deposits</b></td><td>Call: overnight funds. Term deposits: fixed maturities up to 12 months.</td>
+      <td>Interest = Principal × rate × days ÷ 365<br><small>R1m at 5% for 30 days → <b>R4,109.59</b></small></td></tr>
+      <tr><td><b>Commercial paper</b></td><td>Unsecured promissory note issued by a company · usually not interest-bearing · needs a credit rating.</td>
+      <td>Yield = (Face − Issue price) ÷ Issue price × 365 ÷ days<br><small>R1m issued at R970,000, 180 days → <b>6.31%</b></small></td></tr>
+      <tr><td><b>Bankers’ acceptances</b></td><td>Guaranteed by a bank · trade finance · issued at a discount, redeemed at face value.</td>
+      <td>Discount yield = (Face − Price) ÷ Face × 365 ÷ days<br><small>R1m at R985,000, 90 days → <b>6.07%</b></small></td></tr>
+      <tr><td><b>Repos</b></td><td>Sell a security (usually a government bond) and agree to buy it back later at an agreed price, i.e. borrowing
+      against collateral, so the rate is slightly below unsecured borrowing.</td>
+      <td>Repo rate = (Repurchase − Sale price) ÷ Sale price × 365 ÷ repo days<br><small>R1m sold, R1.002m back after 7 days → <b>10.43%</b></small></td></tr>
+      <tr><td><b>Promissory notes</b></td><td>A written promise to pay a set amount on a future date.</td>
+      <td>Interest = Principal × rate × days ÷ 365<br><small>R200,000 at 8% for 120 days → <b>R5,260.27</b></small></td></tr>
+    </tbody>
+  </table>
+
+  <h3>Class-deck pricing for yield and discount instruments</h3>
+  <div class="grid2">
+    <div class="card tight">
+      <h4>Yield instruments (NCD, fixed deposit)</h4>
+      <p><small>Maturity value MV = N × (1 + c × d/B)<br>Secondary price P = MV ÷ (1 + i × d<sub>sm</sub>/B)<br>
+      R10m NCD, 91 days at 11.5% → MV = <b>R10,286,712.33</b>; sold 30 days before maturity at 10.95% → P = <b>R10,194,957.71</b></small></p>
+    </div>
+    <div class="card tight">
+      <h4>Discount instruments (T-bill, BA)</h4>
+      <p><small>Price = N × (1 − discount rate × d/B)<br>R10m T-bill, 92 days at 10.25% → <b>R9,741,643.84</b><br>
+      Discount → yield: i<sub>y</sub> = i<sub>d</sub> ÷ (1 − i<sub>d</sub> × d/B)<br>Yield → discount: i<sub>d</sub> = i<sub>y</sub> ÷ (1 + i<sub>y</sub> × d/B)</small></p>
+    </div>
+  </div>
+
+  <div class="exam">
+    <span class="t">Exam watch</span> A discount yield divides by the <b>face value</b>, while a true yield (money-market or add-on yield)
+    divides by the <b>price paid</b>. The true yield is always higher. On an NCD quote you always buy at the <b>offer</b> rate.
+  </div>
+
+  <div class="foot"><span>Novia One · FMP <b>Module 8 — Financial Calculations</b></span><span>Summarised Reference · for class</span></div>
+</section>
+
+<!-- ================= §4–5 DAY COUNTS, PV, YIELD ================= -->
+<section class="sheet">
+  <div class="sec">§4–5 · Day-count conventions, present value and yield</div>
+
+  <h3>Day-count conventions</h3>
+  <p><small>The day count is a fraction: the <b>numerator</b> is days in the period (actual, or a notional 30 a month) and the <b>denominator</b>
+  is days in the reference year (360 or 365). The five conventions are <b>Actual/360 · Actual/365 · Actual/Actual · 30/360 · 30/360
+  European</b>.</small></p>
+  <table>
+    <thead><tr><th style="width:42%">Market</th><th>Convention</th></tr></thead>
+    <tbody>
+      <tr><td>London interbank market (most currencies)</td><td><b>Actual/360</b></td></tr>
+      <tr><td>Sterling in the London interbank market</td><td><b>Actual/365</b></td></tr>
+      <tr><td>Euro-denominated bonds</td><td>Actual/Actual</td></tr>
+      <tr><td>Fixed-rate non-euro bonds</td><td>Often 30/360</td></tr>
+      <tr><td>South African bonds (accrued interest)</td><td>Actual/Actual</td></tr>
+    </tbody>
+  </table>
+  <div class="card tight">
+    <h4>Converting between conventions</h4>
+    <p><small>Rate on ACT/365 = Rate on ACT/360 × 365 ÷ 360 · Rate on 30/360 = Rate on ACT/360 × actual days ÷ 30/360 days<br>
+    Deposit from 5 May to 31 August at 4.7% ACT/360 (118 actual days, 115 days on 30/360):<br>
+    ACT/365 = 0.047 × 365/360 = <b>4.7653%</b> · 30/360 = 0.047 × 118/115 = <b>4.8226%</b></small></p>
+  </div>
+
+  <h3>Present value and yield (simple interest)</h3>
+  <div class="grid2">
+    <div class="card tight">
+      <div class="formula">PV = Future cash flow ÷ [1 + (i × days/year)]</div>
+      <p><small>USD 1m in 90 days at 6.5%: 1,000,000 ÷ (1 + 0.065 × 90/360) = <b>USD 984,009.84</b></small></p>
+    </div>
+    <div class="card tight">
+      <div class="formula">Yield = (End cash flow ÷ Start cash flow − 1) × year/days</div>
+      <p><small>Painting bought at EUR 24,890, sold 198 days later for 26,525: (26,525/24,890 − 1) × 360/198 = <b>11.94%</b>.
+      Sold for less, the yield is negative (a loss).</small></p>
+    </div>
+  </div>
+
+  <h3>Strips — compounding two rates together</h3>
+  <p><small>Borrow EUR 1m for 73 days at 4.7%, then roll the principal plus interest for 124 days at 4.9%:<br>
+  Interest leg 1 = 1,000,000 × 0.047 × 73/360 = 9,530.56 → refinance 1,009,530.56<br>
+  Interest leg 2 = 1,009,530.56 × 0.049 × 124/360 = 17,038.63 → repay 1,026,569.19<br>
+  Combined rate = (1,026,569.19/1,000,000 − 1) × 360/197 = <b>4.855%</b>. This only works while the total period is no longer than a
+  year.</small></p>
+
+  <div class="foot"><span>Novia One · FMP <b>Module 8 — Financial Calculations</b></span><span>Summarised Reference · for class</span></div>
+</section>
+
+<!-- ================= §5.3–6 INTERPOLATION, EFFECTIVE ================= -->
+<section class="sheet">
+  <div class="sec">§5.3–6 · Interpolation, effective rates and yield to discount</div>
+
+  <h3>Straight-line interpolation (broken dates)</h3>
+  <div class="formula">R = R<sub>1</sub> + (R<sub>2</sub> − R<sub>1</sub>) × (t − t<sub>1</sub>) ÷ (t<sub>2</sub> − t<sub>1</sub>)</div>
+  <p><small>1-month (30 days) = 8.0%, 2-month (61 days) = 8.5%. The 39-day rate = 0.08 + (0.085 − 0.08) × (39 − 30)/(61 − 30) =
+  <b>8.1452%</b>. The same method is used for forward points (see §13).</small></p>
+
+  <h3>Effective (annual equivalent) rate</h3>
+  <p><small>The yield you would earn if interest were rolled over and compounded for a full year. It lets you compare deposits of
+  different lengths on the same basis.</small></p>
+  <div class="formula">Effective rate = [1 + (nominal rate × days/year)]<sup>365/days</sup> − 1</div>
+  <p><small>153 days at 9.1% → 9.475% · 87 days at 9.05% → <b>9.501%</b>. The shorter deposit has the lower quoted rate but the
+  higher effective rate, so it is preferable (unless rates are expected to rise).</small></p>
+
+  <h3>Yield to discount (annualised yield on a discounted security)</h3>
+  <div class="formula">Yield = (Face value − Purchase price) ÷ Purchase price × 360 ÷ days to maturity</div>
+  <p><small>T-bill bought at R95,000, face R100,000, 180 days: 5,000/95,000 × 360/180 = 0.05263 × 2 = <b>10.53%</b></small></p>
+
+  <h3>Discount, add-on and bond-equivalent yield (class deck)</h3>
+  <table>
+    <thead><tr><th style="width:26%">Measure</th><th>Formula</th><th style="width:30%">Example</th></tr></thead>
+    <tbody>
+      <tr><td><b>Discount yield</b></td><td>(Discount ÷ Face) × (360 ÷ days)</td><td><small>240-day CP, HPY 1.35% → 1.349%</small></td></tr>
+      <tr><td><b>Add-on yield</b></td><td>(Interest ÷ Principal) × (360 ÷ days)</td><td><small>Same CP → 2.025%</small></td></tr>
+      <tr><td><b>Bond-equivalent yield</b></td><td>(Discount ÷ Price) × (360 ÷ days)</td><td><small>180-day bill at 2% discount: price 99, BEY = 2.02%</small></td></tr>
+      <tr><td><b>Holding-period return</b></td><td>(End value ÷ Start value − 1) × B ÷ days held</td><td><small>NCD held 30 days → 10.95%</small></td></tr>
+    </tbody>
+  </table>
+
+  <div class="note">
+    <span class="t">Calculator habits</span> Enter money paid out as negative and money received as positive. For a yield or rate, PV must
+    have the opposite sign to PMT and FV, or the calculator returns an error. For monthly problems, divide the rate by 12 and multiply
+    the years by 12, or set P/YR = 12.
+  </div>
+
+  <div class="foot"><span>Novia One · FMP <b>Module 8 — Financial Calculations</b></span><span>Summarised Reference · for class</span></div>
+</section>
+
+<!-- ================= §7 BONDS 1 ================= -->
+<section class="sheet">
+  <div class="sec">§7 · The bond market — price, YTM and accrued interest</div>
+
+  <div class="def">
+    <span class="term">Bond / debenture</span> — a written agreement between the issuer (borrower) and the investor (lender) setting out
+    the <b>face value</b> (nominal or redemption value), the <b>maturity date</b>, the <b>coupon rate</b> (fixed interest on face value,
+    usually paid half-yearly) and the <b>interest payment dates</b>. Government loans are bonds; company loans are debentures.
+  </div>
+
+  <h3>Bond price = PV of all future cash flows</h3>
+  <div class="formula">P = Σ C ÷ (1 + r)<sup>t</sup> + F ÷ (1 + r)<sup>N</sup> &nbsp;&nbsp; (C = F × coupon rate)</div>
+  <div class="grid2">
+    <div class="card tight">
+      <h4>Annual-pay example</h4>
+      <p><small>10-year, R1,000, 10% coupon:<br>at 10% → <b>R1,000</b> (par) · at 8% → <b>R1,134.20</b> (premium) · at 12% → <b>R887.00</b> (discount)<br>
+      N = 10; PMT = 100; FV = 1,000; I/YR = 8 → PV = −1,134.20</small></p>
+    </div>
+    <div class="card tight">
+      <h4>Semi-annual example</h4>
+      <p><small>Halve the coupon and the yield, double the periods. The same bond at 8% YTM: N = 20; PMT = 50; I/YR = 4; FV = 1,000 →
+      PV = <b>−1,135.90</b></small></p>
+    </div>
+  </div>
+  <p><small><b>Zero-coupon bond:</b> value = F ÷ (1 + r)<sup>N</sup>. R1,000, 5 periods at 3% = <b>R862.61</b>.<br>
+  <b>Using spot rates:</b> discount each cash flow at its own spot rate. 3-year 5% bond with spot rates 3%, 4%, 5% = 48.54 + 46.23 + 907.03 =
+  <b>R1,001.80</b> (the no-arbitrage price).</small></p>
+
+  <h3>Yield to maturity (YTM)</h3>
+  <p><small>The single discount rate that makes the PV of the cash flows equal the price. It can only be solved by trial and error or a
+  calculator. Examples: N = 3; PMT = 8; FV = 100; PV = −90.393 → I/YR = <b>12%</b> · N = 5; PMT = 100; FV = 1,000; PV = −950 →
+  <b>10.76%</b>. On a semi-annual bond the YTM is quoted as <b>2 × the semi-annual rate</b>.<br>
+  YTM is only the investor’s actual return if the bond is <b>held to maturity</b>, the <b>coupons are reinvested at the YTM</b>, and the
+  <b>issuer does not default</b>.</small></p>
+
+  <h3>Current yield</h3>
+  <div class="formula">Current yield = Annual cash coupon ÷ Bond price</div>
+  <p><small>20-year, R1,000, 6% semi-annual bond at R802.07: 60 ÷ 802.07 = <b>7.48%</b>. It ignores capital gains and losses and
+  reinvestment income, and it is the same for annual and semi-annual pay.</small></p>
+
+  <h3>Accrued interest, clean and dirty price</h3>
+  <div class="formula">Accrued interest = (Days since last coupon ÷ Days in coupon period) × Coupon</div>
+  <p><small><b>Clean (flat) price</b> = quoted price, excluding accrued interest. <b>Dirty (full) price</b> = clean price + accrued interest, the
+  price actually paid.<br>Class deck: 8% annual bond, 3 years left, YTM 9%: clean price = <b>R974.69</b>; 90 days accrued = 90 × 80/365 =
+  <b>R19.73</b>; dirty price = <b>R994.42</b>.</small></p>
+  <p><small><b>Inflation-linked bonds:</b> adjusted principal = Face value × CPI (settlement date) ÷ CPI (base date).</small></p>
+
+  <div class="foot"><span>Novia One · FMP <b>Module 8 — Financial Calculations</b></span><span>Summarised Reference · for class</span></div>
+</section>
+
+<!-- ================= §7 BONDS 2 ================= -->
+<section class="sheet">
+  <div class="sec">§7 · Bonds — price behaviour, HPR, duration and convexity</div>
+
+  <h3>Price–yield relationships</h3>
+  <ul class="tick">
+    <li>When YTM <b>rises</b>, the price <b>falls</b>, and vice versa (an inverse relationship).</li>
+    <li>Coupon <b>&gt;</b> YTM → <b>premium</b> · coupon <b>=</b> YTM → <b>par</b> · coupon <b>&lt;</b> YTM → <b>discount</b>.</li>
+    <li>The relationship is <b>convex</b>: the price rises more when yields fall than it falls when yields rise by the same amount.</li>
+    <li><b>Lower coupons</b> and <b>longer maturities</b> make a bond more price-sensitive to yield changes.</li>
+    <li>Prices pull to par as maturity approaches (the constant-yield price trajectory).</li>
+  </ul>
+  <p><small><b>What drives bond yields:</b> market interest rate levels (inflation, exchange rates, tax) · maturity (the term structure /
+  yield curve) · expectations of future rates · market forces (supply and demand by segment) · the issuer’s credit quality.</small></p>
+
+  <h3>Capital gain or loss on a sale (holding period)</h3>
+  <p><small>Compare the sale price with the <b>carrying value</b>, which is the price at the original YTM with the remaining term. 20-year, 5%
+  semi-annual bond bought at 6% YTM, sold after 5 years at 91.40: N = 30; I/YR = 3; PMT = 2.5; FV = 100 → PV = 90.20, so a gain of
+  <b>91.40 − 90.20 = 1.20</b> per 100. A bond held to maturity has no capital gain or loss.</small></p>
+
+  <h3>Duration</h3>
+  <div class="grid2">
+    <div class="card tight">
+      <h4>Effective duration</h4>
+      <div class="formula">(V<sub>−</sub> − V<sub>+</sub>) ÷ [2 × V<sub>0</sub> × Δy]</div>
+      <p><small>V<sub>−</sub> = 92.7, V<sub>+</sub> = 88, V<sub>0</sub> = 90, Δy = 25bp: (92.7 − 88) ÷ (2 × 90 × 0.0025) = <b>10.44</b></small></p>
+    </div>
+    <div class="card tight">
+      <h4>Macaulay and modified duration</h4>
+      <p><small>Macaulay = Σ [t × PV(CF<sub>t</sub>)] ÷ P (a weighted-average time to the cash flows)<br>
+      Modified = Macaulay ÷ (1 + YTM/periods per year)</small></p>
+    </div>
+  </div>
+  <p><small><b>Duration effect:</b> %ΔP ≈ −Duration × Δy. An 8% bond, duration 9.42, +30bp: −9.42 × 0.003 = <b>−2.826%</b>.<br>
+  <b>Money duration</b> = market value × duration: R5,000,000 × 10.44% = <b>R522,000</b>.<br>
+  <b>Properties:</b> a zero-coupon bond’s duration equals its maturity · a coupon bond’s duration is less than its maturity · longer
+  maturity → higher duration · higher coupon → lower duration · higher YTM → lower duration.</small></p>
+
+  <h3>Convexity</h3>
+  <div class="formula">Convexity effect ≈ ½ × Convexity × (Δy)<sup>2</sup> &nbsp;&nbsp;·&nbsp;&nbsp; %ΔP ≈ (−Duration × Δy) + ½ × Convexity × (Δy)<sup>2</sup></div>
+  <p><small>Convexity 120, 50bp: 0.5 × 120 × 0.005<sup>2</sup> = <b>0.15%</b>.<br>
+  Duration 9.42, convexity 68.33, +30bp: −2.826% + 0.0307% = <b>−2.7953%</b>.<br>
+  Effective convexity = (V<sub>−</sub> + V<sub>+</sub> − 2V<sub>0</sub>) ÷ [(Δy)<sup>2</sup> × V<sub>0</sub>]. Plain-vanilla and puttable bonds have positive
+  convexity; callable bonds and MBS show negative convexity.</small></p>
+
+  <div class="foot"><span>Novia One · FMP <b>Module 8 — Financial Calculations</b></span><span>Summarised Reference · for class</span></div>
+</section>
+
+<!-- ================= §8 INVESTMENT ANALYSIS ================= -->
+<section class="sheet">
+  <div class="sec">§8 · Investment analysis — ratios and share valuation</div>
+
+  <table>
+    <thead><tr><th style="width:18%">Group</th><th style="width:30%">Ratio</th><th>Formula · what it shows</th></tr></thead>
+    <tbody>
+      <tr><td rowspan="4"><b>Profitability</b></td><td>Gross profit margin</td><td>Gross profit ÷ Revenue × 100 · operational efficiency</td></tr>
+      <tr><td>Net profit margin</td><td>Net profit ÷ Revenue × 100 · overall profitability</td></tr>
+      <tr><td>Return on assets (ROA)</td><td>Net income ÷ Average total assets × 100 · how well assets earn profit</td></tr>
+      <tr><td>Return on equity (ROE)</td><td>Net income ÷ Shareholders’ equity × 100 · return on shareholders’ capital</td></tr>
+      <tr><td rowspan="2"><b>Liquidity</b></td><td>Current ratio</td><td>Current assets ÷ Current liabilities</td></tr>
+      <tr><td>Quick (acid-test) ratio</td><td>(Current assets − Inventory) ÷ Current liabilities</td></tr>
+      <tr><td rowspan="2"><b>Efficiency</b></td><td>Inventory turnover</td><td>Cost of goods sold ÷ Average inventory</td></tr>
+      <tr><td>Receivables turnover</td><td>Net credit sales ÷ Average accounts receivable</td></tr>
+      <tr><td rowspan="2"><b>Solvency</b></td><td>Debt-to-equity</td><td>Total liabilities ÷ Total equity (R60m ÷ R90m = 0.67)</td></tr>
+      <tr><td>Interest cover</td><td>EBIT ÷ Interest expense</td></tr>
+      <tr><td rowspan="4"><b>Market</b></td><td>Earnings per share (EPS)</td><td>(Net income − Preferred dividends) ÷ Weighted average shares outstanding</td></tr>
+      <tr><td>Price-to-earnings (P/E)</td><td>Market price per share ÷ EPS</td></tr>
+      <tr><td>Dividend yield</td><td>Annual dividend per share ÷ Market price × 100</td></tr>
+      <tr><td>Price-to-book (P/B)</td><td>Market price per share ÷ Book value per share</td></tr>
+    </tbody>
+  </table>
+
+  <h3>DuPont — linking margin, turnover and leverage</h3>
+  <div class="formula">ROA = Profit margin × Asset turnover &nbsp;&nbsp;·&nbsp;&nbsp; ROE = ROA ÷ (1 − Debt/Total assets)</div>
+  <p><small>8% margin × 3.0 turnover, no debt → ROA = ROE = <b>24%</b> · ROA 10% with 40% debt → ROE = 10% ÷ 0.6 = <b>16.67%</b> ·
+  6% × 2.5 = 15% ROA, 25% debt → ROE = <b>20%</b>. Asset turnover (sales ÷ total assets) is quoted in <b>times</b>.</small></p>
+
+  <h3>Share returns and valuation</h3>
+  <div class="grid2">
+    <div class="card tight">
+      <h4>Total (holding-period) return</h4>
+      <div class="formula">(P<sub>1</sub> − P<sub>0</sub> + D) ÷ P<sub>0</sub></div>
+      <p><small>R60 → R63 with a R3 dividend: 6 ÷ 60 = <b>10%</b></small></p>
+    </div>
+    <div class="card tight">
+      <h4>Gordon Growth Model</h4>
+      <div class="formula">Value = D<sub>1</sub> ÷ (r − g), &nbsp; D<sub>1</sub> = D<sub>0</sub>(1 + g)</div>
+      <p><small>Use <b>next</b> year’s dividend. Only works if r &gt; g.</small></p>
+    </div>
+  </div>
+  <p><small><b>Multi-period DDM:</b> P<sub>0</sub> = D<sub>1</sub>/(1 + r) + … + (D<sub>n</sub> + P<sub>n</sub>)/(1 + r)<sup>n</sup>. <b>DCF:</b> value = Σ CF<sub>t</sub>/(1 + r)<sup>t</sup>.
+  If the fair value is above the market price, the share is undervalued and a buy; if it is below, the share is overvalued.</small></p>
+
+  <div class="foot"><span>Novia One · FMP <b>Module 8 — Financial Calculations</b></span><span>Summarised Reference · for class</span></div>
+</section>
+
+<!-- ================= §9–12 PORTFOLIO, PLANNING, CORPORATE ================= -->
+<section class="sheet">
+  <div class="sec">§9–12 · Portfolio, financial planning, corporate &amp; structured finance</div>
+
+  <h3>Portfolio management</h3>
+  <table>
+    <thead><tr><th style="width:24%">Measure</th><th style="width:38%">Formula</th><th>Meaning · example</th></tr></thead>
+    <tbody>
+      <tr><td><b>Portfolio return</b></td><td>R<sub>p</sub> = Σ w<sub>i</sub>R<sub>i</sub></td><td>50% at 10% + 50% at 5% = <b>7.5%</b></td></tr>
+      <tr><td><b>Portfolio variance</b></td><td>σ<sub>p</sub><sup>2</sup> = ΣΣ w<sub>i</sub>w<sub>j</sub>σ<sub>ij</sub></td><td>0.5²×4% + 0.5²×9% + 2×0.5×0.5×2% = 4.25% <small>(guide prints 5.25%)</small></td></tr>
+      <tr><td><b>Sharpe ratio</b></td><td>(R<sub>p</sub> − R<sub>f</sub>) ÷ σ<sub>p</sub></td><td>Return per unit of total risk · (10 − 6)/16 = 0.25</td></tr>
+      <tr><td><b>Information ratio</b></td><td>(R<sub>p</sub> − R<sub>b</sub>) ÷ Tracking error</td><td>Consistency of active return vs benchmark</td></tr>
+      <tr><td><b>Tracking error</b></td><td>√[Σ(R<sub>p</sub> − R<sub>b</sub>)² ÷ T]</td><td>Lower = closer to the benchmark</td></tr>
+      <tr><td><b>Beta</b></td><td>β<sub>p</sub> = Σ w<sub>i</sub>β<sub>i</sub></td><td>1 = moves with the market; &gt;1 = more sensitive</td></tr>
+      <tr><td><b>Alpha</b></td><td>R<sub>p</sub> − [R<sub>f</sub> + β<sub>p</sub>(R<sub>m</sub> − R<sub>f</sub>)]</td><td>Positive = outperformance</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Financial planning</h3>
+  <table>
+    <thead><tr><th style="width:30%">Calculation</th><th>Formula · example</th></tr></thead>
+    <tbody>
+      <tr><td><b>Inflation-adjusted FV</b></td><td>FV × 1/(1 + inflation)<sup>n</sup> · R100,000 in 10 years at 6% inflation = <b>R55,840</b> real</td></tr>
+      <tr><td><b>Retirement corpus</b></td><td>C = E × [1 − (1 + r)<sup>−n</sup>] ÷ r (monthly) · R20,000 a month for 25 years at 7% = <b>R2,829,738</b> <small>(guide prints R2,867,758)</small></td></tr>
+      <tr><td><b>Loan instalment (EMI)</b></td><td>P × r × (1 + r)<sup>n</sup> ÷ [(1 + r)<sup>n</sup> − 1] · R1m, 10.5%, 20 years → guide: <b>R10,137.96</b> <small>(calculator: R9,983.80)</small></td></tr>
+      <tr><td><b>Savings to reach a goal</b></td><td>PMT = FV × r ÷ [(1 + r)<sup>n</sup> − 1] · R500,000 in 10 years at 8% → <b>R2,733</b> a month <small>(guide prints R3,986.20)</small></td></tr>
+      <tr><td><b>Net worth · emergency fund · DTI</b></td><td>Assets − Liabilities · Monthly expenses × months covered · Monthly debt payments ÷ Gross monthly income × 100</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Corporate and structured finance</h3>
+  <table>
+    <thead><tr><th style="width:30%">Measure</th><th>Formula · example</th></tr></thead>
+    <tbody>
+      <tr><td><b>NPV</b></td><td>Σ C<sub>t</sub>/(1 + r)<sup>t</sup> − C<sub>0</sub> · R10m project, R3m a year for 5 years at 10% → <b>+R1.37m</b> (accept if &gt; 0)</td></tr>
+      <tr><td><b>IRR</b></td><td>The rate where NPV = 0 · accept if IRR &gt; cost of capital</td></tr>
+      <tr><td><b>WACC</b></td><td>(E/V) × R<sub>e</sub> + (D/V) × R<sub>d</sub> × (1 − T)</td></tr>
+      <tr><td><b>Loan-to-value (LTV)</b></td><td>Loan ÷ Asset value × 100 · R8m on R10m = <b>80%</b></td></tr>
+      <tr><td><b>DSCR</b></td><td>Net operating income ÷ Total debt service · 12 ÷ 10 = <b>1.2</b></td></tr>
+      <tr><td><b>CDS spread</b></td><td>Premium paid ÷ Notional × 100 · R50,000 on R10m = <b>0.5%</b></td></tr>
+    </tbody>
+  </table>
+
+  <div class="foot"><span>Novia One · FMP <b>Module 8 — Financial Calculations</b></span><span>Summarised Reference · for class</span></div>
+</section>
+
+<!-- ================= §13 FX 1 ================= -->
+<section class="sheet">
+  <div class="sec">§13 · Foreign exchange — quotes, reciprocals and cross-rates</div>
+
+  <p><small>FX is OTC with no single exchange rate; London is the main centre. A pair is written XXX/YYY: the first is the <b>base</b>
+  currency, the second the <b>variable (quoted)</b> currency. EUR/USD 1.5465 means €1 = US$1.5465. The euro is always the base.</small></p>
+
+  <div class="grid2">
+    <div class="card tight">
+      <h4>Direct vs indirect quotes</h4>
+      <p><small><b>Direct:</b> USD is the base, e.g. USD/ZAR 7.5050 (R7.5050 = $1).<br>
+      <b>Indirect:</b> local currency is the base against USD: GBP/USD 1.7575, also EUR, AUD and NZD.</small></p>
+    </div>
+    <div class="card tight">
+      <h4>Bid / offer (bank’s view)</h4>
+      <p><small>USD/ZAR 6.90/6.91: the bank <b>buys $ at 6.9000</b> (left) and <b>sells $ at 6.9100</b> (right). The client does the
+      opposite. The spread is a <b>risk spread</b>, not profit.</small></p>
+    </div>
+  </div>
+
+  <h3>Reciprocal rates</h3>
+  <p><small>Divide 1 by each side and <b>swap</b> them so the smaller number stays on the left: USD/ZAR 6.8525/6.8575 → ZAR/USD =
+  1/6.8575 and 1/6.8525 = <b>0.1458/0.1460</b> (as printed in the guide).</small></p>
+
+  <h3>Cross-rates</h3>
+  <table>
+    <thead><tr><th style="width:34%">Given</th><th>Rule</th></tr></thead>
+    <tbody>
+      <tr><td>Two direct quotes (same base, USD)</td><td><b>Divide opposite sides</b> (bid by offer, offer by bid)</td></tr>
+      <tr><td>Two indirect quotes (same variable, USD)</td><td><b>Divide opposite sides</b></td></tr>
+      <tr><td>One direct and one indirect</td><td><b>Multiply the same sides</b> (bid × bid, offer × offer)</td></tr>
+    </tbody>
+  </table>
+  <p><small>CHF/ZAR from USD/CHF 1.5785/90 and USD/ZAR 6.8540/90: bid 6.8540 ÷ 1.5790 = <b>4.3407</b>, offer 6.8590 ÷ 1.5785 = <b>4.3453</b>.<br>
+  GBP/ZAR from GBP/USD 1.8875/80 and USD/ZAR 7.0525/75: bid = 1.8875 × 7.0525 = <b>13.312</b>.<br>
+  Algebra: given A/B and A/C → B/C = A/C ÷ A/B. Given B/A and A/C → B/C = B/A × A/C.</small></p>
+
+  <h3>Point value and price decomposition</h3>
+  <div class="formula">Value of one point = Size of deal × Net change in rate (in the base currency)</div>
+  <p><small>USD 100,000, USD/JPY 114.21 → 114.20: 100,000 × 0.01 = <b>USD 1,000</b> (guide). Most pairs quote to 0.0001; yen to 0.01.
+  USD/ZAR 6.9525/6.9575 is written 6.9525/75: <b>big figure</b> 6.95, <b>small figures</b> 25/75.</small></p>
+
+  <div class="foot"><span>Novia One · FMP <b>Module 8 — Financial Calculations</b></span><span>Summarised Reference · for class</span></div>
+</section>
+
+<!-- ================= §13 FX 2 ================= -->
+<section class="sheet">
+  <div class="sec">§13 · Foreign exchange — forwards, swaps and positions</div>
+
+  <h3>Outright forwards</h3>
+  <p><small>A forward rate is the spot rate adjusted for the interest-rate differential, i.e. the “arbitrage-free” rate. It locks in a
+  future rate, removing losses but also any gains.</small></p>
+  <div class="formula">Forward outright = Spot × [1 + i<sub>q</sub> × d/D<sub>q</sub>] ÷ [1 + i<sub>b</sub> × d/D<sub>b</sub>]</div>
+  <p><small>q = variable (quoted) currency, b = base currency. Check that each currency uses its correct day basis (360 or 365). For
+  periods over a year, compound: Spot × (1 + i<sub>q</sub>)<sup>N</sup> ÷ (1 + i<sub>b</sub>)<sup>N</sup>.</small></p>
+
+  <h3>Forward swaps (points)</h3>
+  <div class="formula">Forward swap = Outright − Spot ≈ Spot × interest differential × d/B</div>
+  <ul class="tick">
+    <li>The <b>higher-interest</b> currency trades at a <b>discount</b> forward (worth less in future); the lower-interest one at a premium.</li>
+    <li>Points <b>larger on the right</b> (e.g. 327/334) → <b>add</b> to spot. Points <b>larger on the left</b> (e.g. 116/111) → <b>subtract</b>.</li>
+    <li>The quoting bank sells the base currency on the far date on the right.</li>
+  </ul>
+
+  <h3>Interpolating a broken date</h3>
+  <p><small>9-month bid 2681, 12-month bid 3587 (30/360): 906 points ÷ 90 days = 10.0666 a day × 30 days = 301.80 → 10-month bid =
+  2681 + 301.80 = <b>2983</b> (0.2983).</small></p>
+
+  <h3>Short dates and forward-forwards</h3>
+  <p><small><b>Overnight</b> T<sub>0</sub>→T<sub>1</sub> · <b>Tom-next</b> T<sub>1</sub>→T<sub>2</sub> · <b>Spot-next</b> T<sub>2</sub>→T<sub>3</sub> ·
+  <b>Spot-a-week</b> T<sub>2</sub>→T<sub>9</sub>. A <b>forward-forward</b> is a swap between two forward dates. Left side = left of the far swap
+  − right of the near swap; right side = right of the far swap − left of the near swap (e.g. 635 − 334 = 301 points).</small></p>
+
+  <h3>Covered interest arbitrage</h3>
+  <p><small>Borrow in one currency, convert at spot, deposit, and sell the proceeds forward. If the swap price is out of line with the
+  interest differential, this locks in cheaper funding. Guide example: CHF 10m effectively borrowed at <b>4.57%</b> instead of 4.62%, a
+  profit of CHF 5,000.</small></p>
+
+  <h3>Running a position and adjusting value dates</h3>
+  <p><small>A position held overnight rolls its value date from T<sub>2</sub> to T<sub>3</sub>, and can be covered in the spot-next
+  deposit market. Customers move forward contracts with swaps: an <b>early draw-down</b> (buy and sell spot against the original date)
+  or an <b>extension</b> (sell and buy spot against a new date).</small></p>
+
+  <div class="foot"><span>Novia One · FMP <b>Module 8 — Financial Calculations</b></span><span>Summarised Reference · for class</span></div>
+</section>
+
+<!-- ================= §14 DERIVATIVES ================= -->
+<section class="sheet">
+  <div class="sec">§14 · Forwards, futures, short selling, margin and options</div>
+
+  <p><small>The <b>long</b> agrees to buy; the <b>short</b> agrees to sell. <b>Investment assets</b> (shares, bonds, gold, silver) obey the
+  arbitrage rules; <b>consumption assets</b> (copper, oil) may trade below the no-arbitrage price.</small></p>
+
+  <table>
+    <thead><tr><th style="width:30%">Underlying</th><th style="width:32%">Forward / futures price</th><th>Example</th></tr></thead>
+    <tbody>
+      <tr><td>No income (discrete)</td><td>F<sub>0</sub> = S<sub>0</sub>(1 + r)<sup>T</sup></td><td>R40, 5%, 3 months → R40.49 <small>(guide: R40.50)</small></td></tr>
+      <tr><td>No income (continuous)</td><td>F = S × e<sup>rT</sup></td><td>R100, 6%, 1 year → <b>R106.18</b></td></tr>
+      <tr><td>Known cash dividends</td><td>F = (S − PV of dividends) × e<sup>rT</sup></td><td>50c quarterly → R104.14</td></tr>
+      <tr><td>Known yield q</td><td>F = S × e<sup>(r − q)T</sup></td><td>R25, r 10%, q 3.96%, 6 months → R25.77</td></tr>
+      <tr><td>Stock index (dividend yield q)</td><td>F = S × e<sup>(r − q)T</sup></td><td>1,300, r 5%, q 1%, 3 months → 1,313.07</td></tr>
+      <tr><td>Currency (foreign rate r<sub>f</sub>)</td><td>F<sub>0</sub> = S<sub>0</sub> × e<sup>(r − r<sub>f</sub>)T</sup></td><td>0.62 USD/AUD, 7% vs 5%, 2 years → <b>0.6453</b></td></tr>
+      <tr><td>Commodity with storage u</td><td>F<sub>0</sub> = S<sub>0</sub> × e<sup>(r + u)T</sup> or (S<sub>0</sub> + U)e<sup>rT</sup></td><td>Consumption assets: F<sub>0</sub> ≤ this</td></tr>
+    </tbody>
+  </table>
+  <p><small><b>Value of a forward:</b> long f = (F<sub>0</sub> − K)e<sup>−rT</sup>; short f = (K − F<sub>0</sub>)e<sup>−rT</sup>. A forward is worth zero when it is agreed.
+  <b>Arbitrage:</b> if F &gt; S(1 + r)<sup>T</sup>, borrow, buy spot and sell the future (cash-and-carry). If F &lt; that, short spot, invest and buy
+  the future.</small></p>
+
+  <div class="grid2">
+    <div class="card tight">
+      <h4>Short selling</h4>
+      <p><small>Profit = shares × (sale price − dividends paid − buy-back price). Short 100 at R100, buy back at R90, R3 dividend:
+      100 × (100 − 3 − 90) = <b>R700</b>. The short seller pays the dividend to the lender.</small></p>
+    </div>
+    <div class="card tight">
+      <h4>Buying on margin</h4>
+      <p><small>Return on equity = (End equity − Initial equity) ÷ Initial equity. Leverage ratio = 1 ÷ margin (50% margin = 2×). Include
+      commission, dividends and margin interest on the loan.</small></p>
+    </div>
+  </div>
+
+  <h3>Option payoffs</h3>
+  <table>
+    <thead><tr><th style="width:22%"></th><th>Call</th><th>Put</th></tr></thead>
+    <tbody>
+      <tr><td><b>Buyer payoff</b></td><td>max(0, Spot − Strike)</td><td>max(0, Strike − Spot)</td></tr>
+      <tr><td><b>Buyer profit</b></td><td>Payoff − premium · R50 call, R2 premium, spot R55 → <b>R3</b></td><td>Payoff − premium · or sell the put: 10.50 − 2.80 = <b>R7.70</b></td></tr>
+      <tr><td><b>Breakeven</b></td><td>Strike + premium (R52)</td><td>Strike − premium</td></tr>
+      <tr><td><b>Writer</b></td><td>Keeps the premium; naked loss is unlimited</td><td>Max gain = premium; max loss if the share falls to zero</td></tr>
+    </tbody>
+  </table>
+  <p><small><b>Intrinsic value</b> (call) = Spot − Strike (if positive). <b>Time value / speculative premium</b> = Premium − Intrinsic value.
+  Long options are usually <b>sold rather than exercised</b> to capture the remaining time value.</small></p>
+
+  <div class="foot"><span>Novia One · FMP <b>Module 8 — Financial Calculations</b></span><span>Summarised Reference · for class</span></div>
+</section>
+
+<!-- ================= APPENDIX ================= -->
+<section class="sheet">
+  <div class="sec">Appendix · Formula sheet &amp; traps</div>
+
+  <table>
+    <thead><tr><th style="width:34%">What you want</th><th>Formula</th></tr></thead>
+    <tbody>
+      <tr><td>FV / PV of a lump sum</td><td>PV(1 + r)<sup>n</sup> · FV ÷ (1 + r)<sup>n</sup></td></tr>
+      <tr><td>FV / PV of an ordinary annuity</td><td>PMT[(1 + r)<sup>n</sup> − 1]/r · PMT[1 − (1 + r)<sup>−n</sup>]/r</td></tr>
+      <tr><td>Annuity due</td><td>Ordinary result × (1 + r)</td></tr>
+      <tr><td>Loan instalment / savings PMT</td><td>PV × r/[1 − (1 + r)<sup>−n</sup>] · FV × r/[(1 + r)<sup>n</sup> − 1]</td></tr>
+      <tr><td>n and i for a lump sum</td><td>ln(FV/PV)/ln(1 + i) · (FV/PV)<sup>1/n</sup> − 1</td></tr>
+      <tr><td>Simple interest · money-market PV</td><td>P × i × d/B · FV ÷ (1 + i × d/B)</td></tr>
+      <tr><td>Discount yield · true yield</td><td>(F − P)/F × B/d · (F − P)/P × B/d</td></tr>
+      <tr><td>Effective rate</td><td>[1 + i × d/B]<sup>365/d</sup> − 1</td></tr>
+      <tr><td>Bond price · current yield</td><td>Σ C/(1 + r)<sup>t</sup> + F/(1 + r)<sup>N</sup> · Annual coupon ÷ Price</td></tr>
+      <tr><td>Effective duration · %ΔP</td><td>(V<sub>−</sub> − V<sub>+</sub>)/(2V<sub>0</sub>Δy) · −DΔy + ½C(Δy)²</td></tr>
+      <tr><td>ROA · ROE (DuPont)</td><td>Margin × Turnover · ROA ÷ (1 − D/A)</td></tr>
+      <tr><td>Gordon Growth · total return</td><td>D<sub>1</sub>/(r − g) · (P<sub>1</sub> − P<sub>0</sub> + D)/P<sub>0</sub></td></tr>
+      <tr><td>Sharpe · NPV · DSCR</td><td>(R<sub>p</sub> − R<sub>f</sub>)/σ<sub>p</sub> · ΣCF/(1 + r)<sup>t</sup> − C<sub>0</sub> · NOI ÷ Debt service</td></tr>
+      <tr><td>Forward price</td><td>S(1 + r)<sup>T</sup> · S·e<sup>rT</sup> · S·e<sup>(r − r<sub>f</sub>)T</sup></td></tr>
+      <tr><td>FX outright · point value</td><td>Spot × (1 + i<sub>q</sub>d/D<sub>q</sub>)/(1 + i<sub>b</sub>d/D<sub>b</sub>) · Size × change</td></tr>
+    </tbody>
+  </table>
+
+  <div class="exam">
+    <span class="t">Traps to avoid</span>
+    <ul class="tick">
+      <li><b>Semi-annual bonds:</b> halve the coupon and the yield, double N. Current yield still uses the <b>annual</b> coupon.</li>
+      <li><b>Monthly loans:</b> r = annual ÷ 12 and n = years × 12.</li>
+      <li><b>Gordon Growth uses D<sub>1</sub></b>, not the dividend just paid. Grow it first.</li>
+      <li><b>Annuity due</b> (payments at the start, e.g. retirement withdrawals): use BEGIN mode or multiply by (1 + r).</li>
+      <li><b>Reciprocal FX rates:</b> swap the sides so the smaller number is on the left.</li>
+      <li><b>Day basis:</b> USD/EUR money markets use 360, ZAR and GBP use 365. The guide mixes 360 and 365, so read each question.</li>
+      <li><b>Leverage multiplies</b> both gains and losses: return on margin = return on the asset × leverage (before interest).</li>
+    </ul>
+  </div>
+  <div class="note">
+    <span class="t">Where the study guide’s printed numbers are off</span> FV example uses (1 + 0.05) but means 8% · bond example
+    gives R1,011.78 (correct: R1,079.85) · EMI R10,137.96 (calculator: R9,983.80) · forward R40.50 (exact: R40.49) · annuity-due example
+    R37,139.05 (formula: R33,931.86) · retirement corpus R2,867,758 (formula: R2,829,738). For MCQs, pick the option that matches the guide.
+  </div>
+
+  <div class="foot"><span>Novia One · FMP <b>Module 8 — Financial Calculations</b></span><span>Summarised Reference · for class</span></div>
+</section>
+
+</body>
+</html>

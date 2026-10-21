@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Module 8 — Financial Calculations &amp; Instrument Evaluations (Workbook Answers)</title>
+<link rel="stylesheet" href="pdf-house-style.css">
+<style>
+body{ line-height:1.42; }
+p{ margin:4px 0; }
+li{ margin:2px 0; }
+h4{ margin:9px 0 2px; }
+.sec{ margin:13px 0 9px; padding:8px 12px; }
+.card{ margin:7px 0; padding:11px 14px; }
+.card.tight{ padding:8px 12px; }
+.note,.exam{ margin:7px 0; padding:9px 13px; }
+.formula{ margin:6px 0; padding:9px; font-size:10.5pt; }
+table{ margin:7px 0; }
+thead th{ padding:5px 8px; }
+tbody td{ padding:5px 8px; vertical-align:top; }
+.kv .row{ padding:4px 2px; }
+.sheet{ padding:15mm 16mm 19mm; }
+.sheet.cover{ padding:16mm 16mm 20mm; }
+/* answer-sheet specifics */
+.marks{ float:right; color:var(--purple); font-weight:700; font-size:9.5pt; }
+h3.qn{ margin:12px 0 4px; padding-bottom:2px; border-bottom:2px solid var(--lav); }
+h3.qn:first-of-type{ margin-top:4px; }
+.ans{ font-weight:700; }
+table.mcq td:first-child{ width:7%; font-weight:700; }
+table.mcq td:nth-child(2){ width:13%; font-weight:700; }
+.step{ margin:3px 0; }
+</style>
+</head>
+<body>
+
+<!-- ================= COVER ================= -->
+<section class="sheet cover">
+  <div class="brand">Novia One<span class="dot">.</span></div>
+  <div class="rule"></div>
+
+  <div style="height:50mm"></div>
+
+  <div class="pill">FMP · MODULE 8 · WORKBOOK</div>
+  <div class="eyebrow" style="margin-top:16px">Occupational Certificate · Financial Markets Practitioner</div>
+  <div class="headline">Financial Calculations &amp;<br>Instrument Evaluations<br><span class="g">workbook answers.</span></div>
+  <p class="lead" style="max-width:150mm;margin-top:10px">Answers to the Module 8 practical-evidence workbook — both questions,
+  <b>155 marks</b>. Every calculation shows the formula, the numbers substituted in, the HP10bII+ calculator keystrokes where the
+  study guide uses them, and the final answer, following the methods in Novia's study guide and class deck.</p>
+
+  <div style="height:14mm"></div>
+
+  <div class="card" style="max-width:150mm">
+    <div class="kv">
+      <div class="row"><span class="k">Question 1 · Multiple choice (1.1–1.40), with workings</span><span class="v">40 marks</span></div>
+      <div class="row"><span class="k">Question 2 · Calculations (2.1–2.24)</span><span class="v">115 marks</span></div>
+      <div class="row"><span class="k"><b>Total</b></span><span class="v"><b>155 marks</b></span></div>
+    </div>
+  </div>
+
+  <div class="card tight" style="max-width:150mm">
+    <p><small><b>Calculator convention.</b> As in the class deck, money paid out is entered as a negative and money received as a
+    positive, so a PV comes out negative when FV and PMT are positive. Rates are entered as a percentage (8, not 0.08). Workings are
+    rounded to two decimals for rand amounts and four decimals for rates.</small></p>
+  </div>
+
+  <div class="foot"><span>Novia One · FMP <b>Module 8 — Financial Calculations</b></span><span>Workbook Answers · S. O’Brien</span></div>
+</section>
+
+<!-- ================= Q1 MCQ 1.1–1.10 ================= -->
+<section class="sheet">
+  <div class="sec">Question 1 · Multiple choice [40]</div>
+  <p><small>Select the correct answer. The working for each answer is shown alongside it.</small></p>
+  <table class="mcq">
+    <thead><tr><th>Q</th><th>Answer</th><th>Working</th></tr></thead>
+    <tbody>
+      <tr><td>1.1</td><td>A · R14,693</td><td>FV = PV × (1 + r)<sup>n</sup> = 10,000 × (1.08)<sup>5</sup> = <b>R14,693.28</b><br>
+      <small>N = 5; I/YR = 8; PV = −10,000; PMT = 0 → FV = 14,693.28</small></td></tr>
+      <tr><td>1.2</td><td>B · R11,171</td><td>PV = FV ÷ (1 + r)<sup>n</sup> = 20,000 ÷ (1.06)<sup>10</sup> = 20,000 ÷ 1.7908 =
+      <b>R11,168</b> (the study guide rounds this to R11,171)<br><small>N = 10; I/YR = 6; FV = 20,000; PMT = 0 → PV = −11,167.90</small></td></tr>
+      <tr><td>1.3</td><td>C · 4.01%</td><td>Discount yield = (Face − Price) ÷ Face × 365 ÷ days<br>
+      = (1,000,000 − 980,000) ÷ 1,000,000 × 365 ÷ 182 = 0.02 × 2.0055 = <b>4.01%</b></td></tr>
+      <tr><td>1.4</td><td>C · R1,079.85</td><td>Coupon C = 10% × 1,000 = R100. P = Σ C ÷ (1 + r)<sup>t</sup> + F ÷ (1 + r)<sup>N</sup><br>
+      = 92.59 + 85.73 + 79.38 + 73.50 + 68.06 + 680.58 = <b>R1,079.85</b><br>
+      <small>N = 5; I/YR = 8; PMT = 100; FV = 1,000 → PV = −1,079.85. Coupon (10%) &gt; yield (8%), so the bond trades at a premium.</small></td></tr>
+      <tr><td>1.5</td><td>B · 12.5%</td><td>ROA = Net income ÷ Average total assets × 100 = 1 ÷ 8 × 100 = <b>12.5%</b></td></tr>
+      <tr><td>1.6</td><td>C · 20.0%</td><td>ROE = Net income ÷ Shareholders’ equity × 100 = 1 ÷ 5 × 100 = <b>20%</b></td></tr>
+      <tr><td>1.7</td><td>C · 10.0%</td><td>Total return = (P<sub>1</sub> − P<sub>0</sub> + Dividend) ÷ P<sub>0</sub> = (63 − 60 + 3) ÷ 60 = 6 ÷ 60 = <b>10%</b></td></tr>
+      <tr><td>1.8</td><td>B · 264.4%</td><td>Contract value = 37,000 × R1.08 = R39,960. Initial margin = 7% × 39,960 = R2,797.20.<br>
+      Gain = 37,000 × (1.13 − 1.08) = R1,850. Return on margin = 1,850 ÷ 2,797.20 = 66.14% for 3 months.<br>
+      Annualised = 66.14% × (12 ÷ 3) = <b>264.6% ≈ 264.4%</b> (option B)</td></tr>
+      <tr><td>1.9</td><td>C · 7.5%</td><td>R<sub>p</sub> = Σ w<sub>i</sub>R<sub>i</sub> = (0.5 × 10%) + (0.5 × 5%) = 5% + 2.5% = <b>7.5%</b></td></tr>
+      <tr><td>1.10</td><td>B · 25%</td><td>Sharpe ratio = (R<sub>p</sub> − R<sub>f</sub>) ÷ σ<sub>p</sub> = (10% − 6%) ÷ 16% = 4 ÷ 16 = <b>0.25 (25%)</b></td></tr>
+    </tbody>
+  </table>
+
+  <div class="foot"><span>Novia One · FMP <b>Module 8 — Financial Calculations</b></span><span>Workbook Answers · S. O’Brien</span></div>
+</section>
+
+<!-- ================= Q1 MCQ 1.11–1.20 ================= -->
+<section class="sheet">
+  <div class="sec">Question 1 · continued</div>
+  <table class="mcq">
+    <thead><tr><th>Q</th><th>Answer</th><th>Working</th></tr></thead>
+    <tbody>
+      <tr><td>1.11</td><td>C · R10,137.96</td><td>EMI = P × r × (1 + r)<sup>n</sup> ÷ [(1 + r)<sup>n</sup> − 1], with r = 10.5% ÷ 12 = 0.00875 and
+      n = 20 × 12 = 240.<br>The study guide works this exact example and gives <b>R10,137.96</b>.<br>
+      <small>N = 240; I/YR = 10.5 (P/YR = 12); PV = 1,000,000; FV = 0 → PMT. Note: on a calculator this comes out at R9,983.80; C is the
+      guide’s answer and the closest option.</small></td></tr>
+      <tr><td>1.12</td><td>B · R1.20 gain</td><td>Carrying value at sale (15 years = 30 half-years left, at the original YTM):<br>
+      N = 30; I/YR = 6 ÷ 2 = 3; PMT = 5 ÷ 2 = 2.5; FV = 100 → PV = −90.20<br>
+      Capital gain = sale price − carrying value = 91.40 − 90.20 = <b>R1.20 gain per R100 face value</b></td></tr>
+      <tr><td>1.13</td><td>C · 9.501%</td><td>Effective rate = [1 + (nominal rate × days ÷ year)]<sup>365 ÷ days</sup> − 1<br>
+      = [1 + (0.0905 × 87 ÷ 360)]<sup>365 ÷ 87</sup> − 1 = (1.021871)<sup>4.1954</sup> − 1 = <b>9.501%</b></td></tr>
+      <tr><td>1.14</td><td>C · 10.53%</td><td>Yield = (Face − Price) ÷ Price × 360 ÷ days = (100,000 − 95,000) ÷ 95,000 × 360 ÷ 180<br>
+      = 0.05263 × 2 = <b>10.53%</b></td></tr>
+      <tr><td>1.15</td><td>B · 0.15%</td><td>Convexity effect = ½ × Convexity × (Δy)<sup>2</sup> = 0.5 × 120 × (0.005)<sup>2</sup> = 0.0015 = <b>0.15%</b></td></tr>
+      <tr><td>1.16</td><td>B · R700</td><td>Short-sale profit = shares × (sale price − dividend − buy-back price) = 100 × (100 − 3 − 90) = <b>R700</b><br>
+      <small>The short seller must pay the R3 dividend to the lender of the shares.</small></td></tr>
+      <tr><td>1.17</td><td>A · R40.49</td><td>F<sub>0</sub> = S<sub>0</sub> × (1 + r)<sup>T</sup> = 40 × (1.05)<sup>3/12</sup> = 40 × 1.012272 = <b>R40.49</b><br>
+      <small>Note: the study guide’s final line rounds this to R40.50 (option B), but the same guide repays the loan at
+      R40 × (1.05)<sup>0.25</sup> = R40.49, which is the exact answer.</small></td></tr>
+      <tr><td>1.18</td><td>B · R106.18</td><td>Continuous compounding: F = S × e<sup>(r × t)</sup> = 100 × e<sup>(0.06 × 1)</sup> = 100 × 1.061837 = <b>R106.18</b></td></tr>
+      <tr><td>1.19</td><td>A · 0.1438/0.1440</td><td>Reciprocal: divide 1 by each side and swap the sides (smaller number on the left).<br>
+      1 ÷ 6.9575 = 0.14373 (new bid) and 1 ÷ 6.9525 = 0.14383 (new offer).<br>
+      <small>A is the only option with the bid below the offer that fits these figures, following the guide’s rounding of its own example
+      (0.1458/0.1460). C and D have the sides the wrong way round.</small></td></tr>
+      <tr><td>1.20</td><td>C · R1.37 million</td><td>NPV = Σ C<sub>t</sub> ÷ (1 + r)<sup>t</sup> − C<sub>0</sub><br>
+      PV of inflows: N = 5; I/YR = 10; PMT = 3; FV = 0 → PV = 11.37 million<br>
+      NPV = 11.37 − 10 = <b>R1.37 million</b> (positive, so the project adds value)</td></tr>
+    </tbody>
+  </table>
+
+  <div class="foot"><span>Novia One · FMP <b>Module 8 — Financial Calculations</b></span><span>Workbook Answers · S. O’Brien</span></div>
+</section>
+
+<!-- ================= Q1 MCQ 1.21–1.30 ================= -->
+<section class="sheet">
+  <div class="sec">Question 1 · continued</div>
+  <table class="mcq">
+    <thead><tr><th>Q</th><th>Answer</th><th>Working</th></tr></thead>
+    <tbody>
+      <tr><td>1.21</td><td>B · 1.25x</td><td>The answer is in “times”, so this is asset turnover:<br>
+      Sales ÷ Total assets = 10 ÷ 8 = <b>1.25 times</b></td></tr>
+      <tr><td>1.22</td><td>C · 24%</td><td>ROA = Profit margin × Asset turnover = 8% × 3.0 = 24%.<br>
+      With no debt, equity = total assets, so <b>ROE = ROA = 24%</b></td></tr>
+      <tr><td>1.23</td><td>C · 16.67%</td><td>ROE = ROA ÷ (1 − Debt/Total assets) = 10% ÷ (1 − 0.40) = 10% ÷ 0.60 = <b>16.67%</b></td></tr>
+      <tr><td>1.24</td><td>C · 12%</td><td>Solve for the rate that sets the PV of the cash flows equal to the price:<br>
+      N = 3; PMT = 8; FV = 100; PV = −90.393 → I/YR = <b>12%</b><br>
+      <small>Check: 8 ÷ 1.12 + 8 ÷ 1.12<sup>2</sup> + 108 ÷ 1.12<sup>3</sup> = 7.14 + 6.38 + 76.87 = 90.39</small></td></tr>
+      <tr><td>1.25</td><td>C · 0.6453</td><td>F<sub>0</sub> = S<sub>0</sub> × e<sup>(r − r<sub>f</sub>)T</sup> = 0.62 × e<sup>(0.07 − 0.05) × 2</sup> =
+      0.62 × e<sup>0.04</sup> = 0.62 × 1.040811 = <b>0.6453</b></td></tr>
+      <tr><td>1.26</td><td>B · 0.03%</td><td>Convexity effect = 0.5 × 68.33 × (0.003)<sup>2</sup> = 0.000307 = <b>0.0307% ≈ 0.03%</b></td></tr>
+      <tr><td>1.27</td><td>B · −2.7953%</td><td>Duration effect = −9.42 × 0.003 = −0.02826 (−2.826%)<br>
+      Convexity effect = 0.5 × 68.33 × (0.003)<sup>2</sup> = +0.000307 (+0.0307%)<br>
+      %ΔP = −0.02826 + 0.000307 = <b>−2.7953%</b></td></tr>
+      <tr><td>1.28</td><td>B · R3</td><td>Payoff = Spot − Strike = 55 − 50 = R5. Profit = Payoff − Premium = 5 − 2 = <b>R3</b></td></tr>
+      <tr><td>1.29</td><td>C · 20%</td><td>ROE = Net income ÷ Equity = 10 ÷ 50 = <b>20%</b></td></tr>
+      <tr><td>1.30</td><td>C · 1.2</td><td>DSCR = Net operating income ÷ Total debt service = 12 ÷ 10 = <b>1.2 times</b></td></tr>
+    </tbody>
+  </table>
+
+  <div class="foot"><span>Novia One · FMP <b>Module 8 — Financial Calculations</b></span><span>Workbook Answers · S. O’Brien</span></div>
+</section>
+
+<!-- ================= Q1 MCQ 1.31–1.40 ================= -->
+<section class="sheet">
+  <div class="sec">Question 1 · continued</div>
+  <table class="mcq">
+    <thead><tr><th>Q</th><th>Answer</th><th>Working</th></tr></thead>
+    <tbody>
+      <tr><td>1.31</td><td>C · 7.48%</td><td>Annual coupon = 6% × 1,000 = R60 (the same whether it is paid annually or semi-annually).<br>
+      Current yield = Annual coupon ÷ Price = 60 ÷ 802.07 = <b>7.48%</b></td></tr>
+      <tr><td>1.32</td><td>C · R448.15</td><td>Amount financed = 25,700 − 3,598 = R22,102. r = 8% ÷ 12 = 0.6667%; n = 5 × 12 = 60.<br>
+      PMT = P × r ÷ [1 − (1 + r)<sup>−n</sup>] = 22,102 × 0.006667 ÷ [1 − (1.006667)<sup>−60</sup>] = <b>R448.15</b><br>
+      <small>N = 60; I/YR = 8 ÷ 12 = 0.6667; PV = 22,102; FV = 0 → PMT = −448.15</small></td></tr>
+      <tr><td>1.33</td><td>C · R5.75</td><td>Intrinsic value of a call = Spot − Strike = 45.75 − 40 = <b>R5.75</b><br>
+      <small>The rest of the premium, 7.50 − 5.75 = R1.75, is time value.</small></td></tr>
+      <tr><td>1.34</td><td>B · R1 and R5</td><td>Intrinsic value = 41 − 40 = <b>R1</b>. Speculative premium = Option price − Intrinsic value = 6 − 1 = <b>R5</b></td></tr>
+      <tr><td>1.35</td><td>B · R7.70</td><td>Profit from selling the put = Put sell price − Put purchase price = 10.50 − 2.80 = <b>R7.70 per unit</b><br>
+      <small>(R770 on a 100-unit contract.)</small></td></tr>
+      <tr><td>1.36</td><td>C · 16.67%</td><td>ROE = ROA ÷ (1 − Debt/Total assets) = 10% ÷ 0.60 = <b>16.67%</b></td></tr>
+      <tr><td>1.37</td><td>B · Actual/365</td><td>The London interbank market uses <b>Actual/360</b>, except for sterling, which uses <b>Actual/365</b>.</td></tr>
+      <tr><td>1.38</td><td>B · 4.7653%</td><td>Rate on ACT/365 basis = Rate on ACT/360 basis × 365 ÷ 360 = 0.047 × 365 ÷ 360 = <b>4.7653%</b></td></tr>
+      <tr><td>1.39</td><td>C · USD 1,000</td><td>Value of one point = Size of deal × Net change in rate = USD 100,000 × 0.01 = <b>USD 1,000</b>
+      (the study guide’s answer, expressed in the base currency)</td></tr>
+      <tr><td>1.40</td><td>C · 0.15</td><td>Convexity effect = 0.5 × 120 × (0.005)<sup>2</sup> = 0.0015, i.e. <b>0.15%</b> (option C, expressed as a percentage)</td></tr>
+    </tbody>
+  </table>
+
+  <div class="foot"><span>Novia One · FMP <b>Module 8 — Financial Calculations</b></span><span>Workbook Answers · S. O’Brien</span></div>
+</section>
+
+<!-- ================= Q2.1–2.3 ================= -->
+<section class="sheet">
+  <div class="sec">Question 2 · Calculations [115]</div>
+
+  <h3 class="qn">2.1 &nbsp;Happy Harry — R10,000 invested for 18 years at 6% a year. Amount available on the 18th birthday?<span class="marks">(5)</span></h3>
+  <p>This is the future value of a single amount, compounded annually.</p>
+  <div class="formula">FV = PV × (1 + r)<sup>n</sup></div>
+  <p class="step">PV = R10,000 · r = 6% = 0.06 · n = 18 years</p>
+  <p class="step">FV = 10,000 × (1 + 0.06)<sup>18</sup> = 10,000 × 2.854339 = <b>R28,543.39</b></p>
+  <p class="step"><small>Calculator: N = 18; I/YR = 6; PV = −10,000; PMT = 0 → FV = 28,543.39</small></p>
+  <p class="ans">Answer: R28,543.39 will be available on her 18th birthday.</p>
+
+  <h3 class="qn">2.2 &nbsp;Rudy — how much to deposit now for R15,000 in 20 years at 7% a year?<span class="marks">(5)</span></h3>
+  <p>This is the present value of a single future amount.</p>
+  <div class="formula">PV = FV ÷ (1 + r)<sup>n</sup></div>
+  <p class="step">FV = R15,000 · r = 7% = 0.07 · n = 20 years</p>
+  <p class="step">PV = 15,000 ÷ (1 + 0.07)<sup>20</sup> = 15,000 ÷ 3.869684 = <b>R3,876.29</b></p>
+  <p class="step"><small>Calculator: N = 20; I/YR = 7; FV = 15,000; PMT = 0 → PV = −3,876.29</small></p>
+  <p class="ans">Answer: Rudy must deposit R3,876.29 today.</p>
+
+  <h3 class="qn">2.3 &nbsp;Annuity — R100 a month for 15 years at 0.75% a month. Amount accumulated?<span class="marks">(5)</span></h3>
+  <p>This is the future value of an ordinary annuity (deposits at the end of each month). The rate is already a monthly rate.</p>
+  <div class="formula">FVA = PMT × [(1 + i)<sup>n</sup> − 1] ÷ i</div>
+  <p class="step">PMT = R100 · i = 0.75% = 0.0075 per month · n = 15 × 12 = 180 months</p>
+  <p class="step">FVA = 100 × [(1.0075)<sup>180</sup> − 1] ÷ 0.0075 = 100 × (3.838043 − 1) ÷ 0.0075 = 100 × 378.4058 = <b>R37,840.58</b></p>
+  <p class="step"><small>Calculator: N = 180; I/YR = 0.75 (P/YR = 1); PV = 0; PMT = −100 → FV = 37,840.58</small></p>
+  <p class="ans">Answer: R37,840.58 will be accumulated after 15 years (R18,000 deposited plus R19,840.58 interest).</p>
+
+  <div class="foot"><span>Novia One · FMP <b>Module 8 — Financial Calculations</b></span><span>Workbook Answers · S. O’Brien</span></div>
+</section>
+
+<!-- ================= Q2.4–2.7 ================= -->
+<section class="sheet">
+  <div class="sec">Question 2 · continued</div>
+
+  <h3 class="qn">2.4 &nbsp;R10,000 receivable in five years at 10% a year. Present value?<span class="marks">(7)</span></h3>
+  <p>The present value is the amount I would accept today instead of R10,000 in five years, given that I can earn 10% a year.</p>
+  <div class="formula">PV = FV ÷ (1 + r)<sup>n</sup> = FV × 1 ÷ (1 + r)<sup>n</sup></div>
+  <p class="step">FV = R10,000 · r = 10% = 0.10 · n = 5 years</p>
+  <p class="step">Discount factor = 1 ÷ (1.10)<sup>5</sup> = 1 ÷ 1.61051 = 0.620921</p>
+  <p class="step">PV = 10,000 × 0.620921 = <b>R6,209.21</b></p>
+  <p class="step"><small>Calculator: N = 5; I/YR = 10; FV = 10,000; PMT = 0 → PV = −6,209.21</small></p>
+  <p class="step"><small>Check by compounding forward: 6,209.21 × 1.10<sup>5</sup> = 6,209.21 → 6,830.13 → 7,513.14 → 8,264.46 → 9,090.91 →
+  10,000.00.</small></p>
+  <p class="ans">Answer: The present value is R6,209.21.</p>
+
+  <h3 class="qn">2.5 &nbsp;R140,000 in 13 years at 14% a year. Deposit required today?<span class="marks">(2)</span></h3>
+  <p class="step">PV = FV ÷ (1 + r)<sup>n</sup> = 140,000 ÷ (1.14)<sup>13</sup> = 140,000 ÷ 5.492411 = <b>R25,489.71</b></p>
+  <p class="step"><small>Calculator: N = 13; I/YR = 14; FV = 140,000; PMT = 0 → PV = −25,489.71</small></p>
+
+  <h3 class="qn">2.6 &nbsp;How many years for R136,000 to grow to R468,000 at 8% a year?<span class="marks">(2)</span></h3>
+  <p class="step">n = ln(FV ÷ PV) ÷ ln(1 + i) = ln(468,000 ÷ 136,000) ÷ ln(1.08) = ln(3.441176) ÷ ln(1.08) = 1.235813 ÷ 0.076961 =
+  <b>16.06 years</b></p>
+  <p class="step"><small>Calculator: I/YR = 8; PV = −136,000; PMT = 0; FV = 468,000 → N = 16.06</small></p>
+
+  <h3 class="qn">2.7 &nbsp;What annual rate grows R137,000 to R475,000 in 14 years?<span class="marks">(2)</span></h3>
+  <p class="step">i = (FV ÷ PV)<sup>1/n</sup> − 1 = (475,000 ÷ 137,000)<sup>1/14</sup> − 1 = (3.467153)<sup>0.071429</sup> − 1 =
+  <b>9.29% a year</b></p>
+  <p class="step"><small>Calculator: N = 14; PV = −137,000; PMT = 0; FV = 475,000 → I/YR = 9.29</small></p>
+
+  <div class="foot"><span>Novia One · FMP <b>Module 8 — Financial Calculations</b></span><span>Workbook Answers · S. O’Brien</span></div>
+</section>
+
+<!-- ================= Q2.8–2.9 ================= -->
+<section class="sheet">
+  <div class="sec">Question 2 · continued</div>
+
+  <h3 class="qn">2.8 &nbsp;Borrow R389,000, repay in 25 equal annual instalments (end of year) at 14%. Annual payment?<span class="marks">(2)</span></h3>
+  <p class="step">PMT = PV × i ÷ [1 − (1 + i)<sup>−n</sup>] = 389,000 × 0.14 ÷ [1 − (1.14)<sup>−25</sup>] = 54,460 ÷ 0.962210 =
+  <b>R56,598.88 a year</b></p>
+  <p class="step"><small>Calculator: N = 25; I/YR = 14; PV = 389,000; FV = 0 → PMT = −56,598.88</small></p>
+
+  <h3 class="qn">2.9 &nbsp;Retirement plan — equal annual deposits for 33 years at 12% to fund R180,000 a year (beginning of year) for 27
+  years at 6%, with R2,500,000 left at the end.<span class="marks">(5)</span></h3>
+  <p>I work backwards in three steps: first find the fund needed on the retirement date (year 33), then the deposits that will build it.</p>
+
+  <h4>Step 1 · PV at retirement of the 27 withdrawals (annuity due at 6%)</h4>
+  <div class="formula">PV<sub>due</sub> = PMT × [1 − (1 + r)<sup>−n</sup>] ÷ r × (1 + r)</div>
+  <p class="step">= 180,000 × [1 − (1.06)<sup>−27</sup>] ÷ 0.06 × 1.06 = 180,000 × 13.210534 × 1.06 = <b>R2,520,569.91</b></p>
+  <p class="step"><small>Calculator (BEGIN mode): N = 27; I/YR = 6; PMT = 180,000; FV = 0 → PV = −2,520,569.91</small></p>
+
+  <h4>Step 2 · PV at retirement of the R2,500,000 left at death (27 years later at 6%)</h4>
+  <p class="step">PV = 2,500,000 ÷ (1.06)<sup>27</sup> = 2,500,000 ÷ 4.822346 = <b>R518,419.88</b></p>
+
+  <h4>Step 3 · Total fund needed at year 33, and the deposits at 12%</h4>
+  <p class="step">Fund needed = 2,520,569.91 + 518,419.88 = <b>R3,038,989.79</b></p>
+  <div class="formula">PMT = FV × i ÷ [(1 + i)<sup>n</sup> − 1]</div>
+  <p class="step">PMT = 3,038,989.79 × 0.12 ÷ [(1.12)<sup>33</sup> − 1] = 3,038,989.79 ÷ 342.429446 = <b>R8,874.79</b></p>
+  <p class="step"><small>Calculator (END mode): N = 33; I/YR = 12; PV = 0; FV = 3,038,989.79 → PMT = −8,874.79</small></p>
+  <p class="ans">Answer: Equal annual deposits of R8,874.79 at the end of each year for the next 33 years.</p>
+
+  <div class="foot"><span>Novia One · FMP <b>Module 8 — Financial Calculations</b></span><span>Workbook Answers · S. O’Brien</span></div>
+</section>
+
+<!-- ================= Q2.10–2.12 ================= -->
+<section class="sheet">
+  <div class="sec">Question 2 · continued</div>
+
+  <h3 class="qn">2.10 &nbsp;Duration of a bond priced at R82 — R83.50 if rates fall 30bp, R80.75 if rates rise 30bp.<span class="marks">(5)</span></h3>
+  <p>Using the study guide’s effective duration formula:</p>
+  <div class="formula">Effective duration = (V<sub>−</sub> − V<sub>+</sub>) ÷ [2 × V<sub>0</sub> × Δy]</div>
+  <p class="step">V<sub>−</sub> (price when yields fall) = 83.50 · V<sub>+</sub> (price when yields rise) = 80.75 · V<sub>0</sub> = 82 · Δy = 30bp = 0.003</p>
+  <p class="step">Duration = (83.50 − 80.75) ÷ (2 × 82 × 0.003) = 2.75 ÷ 0.492 = <b>5.59</b></p>
+  <p class="ans">Answer: The duration is 5.59, so for every 100bp change in yield the bond’s price will change by about 5.59% in the opposite
+  direction (about 1.68% for the 30bp move).</p>
+
+  <h3 class="qn">2.11 &nbsp;Trudeau Corporation — stock rose from $27 to $40 and paid a $1 dividend. Rate of return?<span class="marks">(5)</span></h3>
+  <p>The total (holding-period) return includes both the capital gain and the dividend income.</p>
+  <div class="formula">Rate of return = (P<sub>1</sub> − P<sub>0</sub> + D<sub>1</sub>) ÷ P<sub>0</sub></div>
+  <p class="step">Capital gain = 40 − 27 = $13 · Dividend = $1 · Total = $14</p>
+  <p class="step">Rate of return = 14 ÷ 27 = <b>51.85%</b> (capital gain 48.15% + dividend yield 3.70%)</p>
+
+  <h3 class="qn">2.12 &nbsp;Following year — dividend raised to $1.40, stock fell from $40 to $24. Rate of return?<span class="marks">(5)</span></h3>
+  <p class="step">Capital loss = 24 − 40 = −$16 · Dividend = $1.40 · Total = −$14.60</p>
+  <p class="step">Rate of return = (24 − 40 + 1.40) ÷ 40 = −14.60 ÷ 40 = <b>−36.5%</b> (capital loss −40% + dividend yield 3.5%)</p>
+  <p class="ans">Answer: A loss of 36.5% to the stockholder. The higher dividend only partly offsets the fall in price.</p>
+
+  <div class="foot"><span>Novia One · FMP <b>Module 8 — Financial Calculations</b></span><span>Workbook Answers · S. O’Brien</span></div>
+</section>
+
+<!-- ================= Q2.13–2.15 ================= -->
+<section class="sheet">
+  <div class="sec">Question 2 · continued</div>
+
+  <h3 class="qn">2.13 &nbsp;After-tax profit margin 8%, asset turnover 3.0 times, no debt. ROA and ROE?<span class="marks">(8)</span></h3>
+  <p>Return on assets can be broken into the profit margin and the asset turnover (the DuPont relationship):</p>
+  <div class="formula">ROA = (Net income ÷ Sales) × (Sales ÷ Total assets) = Profit margin × Asset turnover</div>
+  <p class="step">ROA = 8% × 3.0 = <b>24%</b></p>
+  <p>Return on equity is ROA adjusted for how much of the assets are financed by debt:</p>
+  <div class="formula">ROE = ROA ÷ (1 − Debt ÷ Total assets)</div>
+  <p class="step">With no debt, Debt ÷ Total assets = 0, so ROE = 24% ÷ (1 − 0) = <b>24%</b></p>
+  <p class="ans">Answer: ROA = 24% and ROE = 24%. They are equal because, with no debt, total assets are financed entirely by equity.</p>
+
+  <h3 class="qn">2.14 &nbsp;ROA of 10% and a 40% debt-to-total-assets ratio. ROE?<span class="marks">(5)</span></h3>
+  <p class="step">ROE = ROA ÷ (1 − Debt ÷ Total assets) = 10% ÷ (1 − 0.40) = 10% ÷ 0.60 = <b>16.67%</b></p>
+  <p class="step"><small>Proof with numbers: assets R100, debt R40, equity R60, net income R10. ROA = 10 ÷ 100 = 10%; ROE = 10 ÷ 60 = 16.67%.</small></p>
+  <p class="ans">Answer: ROE = 16.67%. Debt financing (leverage) lifts the return to shareholders above the return on assets.</p>
+
+  <h3 class="qn">2.15 &nbsp;Net income ÷ sales = 6%, sales ÷ total assets = 2.5x, debt ÷ total assets = 25%. ROA and ROE?<span class="marks">(7)</span></h3>
+  <p class="step">ROA = Profit margin × Asset turnover = 6% × 2.5 = <b>15%</b></p>
+  <p class="step">ROE = ROA ÷ (1 − Debt ÷ Total assets) = 15% ÷ (1 − 0.25) = 15% ÷ 0.75 = <b>20%</b></p>
+  <p class="step"><small>Proof with numbers: assets R100, sales R250, net income R15, debt R25, equity R75. ROA = 15 ÷ 100 = 15%;
+  ROE = 15 ÷ 75 = 20%.</small></p>
+  <p class="ans">Answer: ROA = 15% and ROE = 20%.</p>
+
+  <div class="foot"><span>Novia One · FMP <b>Module 8 — Financial Calculations</b></span><span>Workbook Answers · S. O’Brien</span></div>
+</section>
+
+<!-- ================= Q2.16–2.17 ================= -->
+<section class="sheet">
+  <div class="sec">Question 2 · continued</div>
+
+  <h3 class="qn">2.16 &nbsp;Dividend of 900 last year, next year’s 10% higher, sale at 11,000 at year end, required return 15%. Value using the
+  dividend discount model.<span class="marks">(5)</span></h3>
+  <p>The value of the share is the present value of the cash flows the investor will receive: next year’s dividend plus the sale price.</p>
+  <div class="formula">P<sub>0</sub> = (D<sub>1</sub> + P<sub>1</sub>) ÷ (1 + r)</div>
+  <p class="step">D<sub>1</sub> = 900 × 1.10 = 990 · P<sub>1</sub> = 11,000 · r = 15%</p>
+  <p class="step">P<sub>0</sub> = (990 + 11,000) ÷ 1.15 = 11,990 ÷ 1.15 = <b>10,426.09</b></p>
+  <p class="ans">Answer: The value of the stock is 10,426.09.</p>
+
+  <h3 class="qn">2.17 &nbsp;Holding for 2 years instead — dividend grows at 10%, sale at 11,500 after two years, same 15% required return.<span class="marks">(7)</span></h3>
+  <div class="formula">P<sub>0</sub> = D<sub>1</sub> ÷ (1 + r) + (D<sub>2</sub> + P<sub>2</sub>) ÷ (1 + r)<sup>2</sup></div>
+  <table>
+    <thead><tr><th>Year</th><th>Cash flow</th><th class="r">Amount</th><th class="r">Discount factor at 15%</th><th class="r">Present value</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>D<sub>1</sub> = 900 × 1.10</td><td class="r">990.00</td><td class="r">1 ÷ 1.15 = 0.869565</td><td class="r">860.87</td></tr>
+      <tr><td>2</td><td>D<sub>2</sub> = 990 × 1.10</td><td class="r">1,089.00</td><td class="r">1 ÷ 1.15<sup>2</sup> = 0.756144</td><td class="r">823.44</td></tr>
+      <tr><td>2</td><td>P<sub>2</sub> (sale price)</td><td class="r">11,500.00</td><td class="r">0.756144</td><td class="r">8,695.65</td></tr>
+      <tr><td colspan="4"><b>Value of the stock, P<sub>0</sub></b></td><td class="r"><b>10,379.96</b></td></tr>
+    </tbody>
+  </table>
+  <p class="step">P<sub>0</sub> = 990 ÷ 1.15 + (1,089 + 11,500) ÷ 1.15<sup>2</sup> = 860.87 + 9,519.09 = <b>10,379.96</b></p>
+  <p class="ans">Answer: The value of the stock over a two-year holding period is 10,379.96.</p>
+
+  <div class="foot"><span>Novia One · FMP <b>Module 8 — Financial Calculations</b></span><span>Workbook Answers · S. O’Brien</span></div>
+</section>
+
+<!-- ================= Q2.18–2.19 ================= -->
+<section class="sheet">
+  <div class="sec">Question 2 · continued</div>
+
+  <h3 class="qn">2.18 &nbsp;Blue-chip telecoms share — dividend of 820 cents this year, growth of 1% a year, required return 8%. Fair price using the
+  Gordon Growth Model.<span class="marks">(7)</span></h3>
+  <div class="formula">Value of stock = D<sub>1</sub> ÷ (r − g)</div>
+  <p class="step">D<sub>0</sub> = 820c (the dividend just paid) · g = 1% · r = 8%</p>
+  <p class="step">D<sub>1</sub> = D<sub>0</sub> × (1 + g) = 820 × 1.01 = <b>828.20c</b></p>
+  <p class="step">Value = 828.20 ÷ (0.08 − 0.01) = 828.20 ÷ 0.07 = <b>11,831.43 cents</b> (R118.31)</p>
+  <p class="ans">Answer: The fair price of the share is 11,831.43c, or R118.31.</p>
+
+  <h3 class="qn">2.19 &nbsp;Based on the current market price shown, should the investor consider buying the share?<span class="marks">(4)</span></h3>
+  <p>The chart shows the share trading at <b>10,781c (R107.81) on 12 March</b>, down 211c (1.92%) on the day, and down from a year-to-date
+  high of around 12,350c in mid-February.</p>
+  <p class="step">Fair value 11,831.43c − market price 10,781c = <b>1,050.43c undervalued</b> (1,050.43 ÷ 10,781 = 9.7% upside)</p>
+  <p>Yes, the investor should consider buying. The market price is about 9.7% below the Gordon Growth fair value, so at today’s price the
+  share is expected to earn more than her 8% required return. However, the share has been falling sharply since February, so she should
+  check whether the market is pricing in bad news. The valuation is also very sensitive to the inputs: with growth of only 1%, a small
+  change in the required return or in the growth rate changes the fair price a lot (at a 9% required return the value drops to R103.53,
+  below the market price).</p>
+
+  <div class="foot"><span>Novia One · FMP <b>Module 8 — Financial Calculations</b></span><span>Workbook Answers · S. O’Brien</span></div>
+</section>
+
+<!-- ================= Q2.20 ================= -->
+<section class="sheet">
+  <div class="sec">Question 2 · continued</div>
+
+  <h3 class="qn">2.20 &nbsp;Value of a R1,000 par, 5-year, 6% annual coupon bond at discount rates of 4%, 6% and 7%.<span class="marks">(6)</span></h3>
+  <div class="formula">P = Σ C ÷ (1 + r)<sup>t</sup> + F ÷ (1 + r)<sup>N</sup> &nbsp;&nbsp; with C = 6% × 1,000 = R60, F = R1,000, N = 5</div>
+  <table>
+    <thead><tr><th>Cash flow</th><th class="r">PV at 4%</th><th class="r">PV at 6%</th><th class="r">PV at 7%</th></tr></thead>
+    <tbody>
+      <tr><td>Year 1 coupon R60</td><td class="r">57.69</td><td class="r">56.60</td><td class="r">56.07</td></tr>
+      <tr><td>Year 2 coupon R60</td><td class="r">55.47</td><td class="r">53.40</td><td class="r">52.41</td></tr>
+      <tr><td>Year 3 coupon R60</td><td class="r">53.34</td><td class="r">50.38</td><td class="r">48.98</td></tr>
+      <tr><td>Year 4 coupon R60</td><td class="r">51.29</td><td class="r">47.53</td><td class="r">45.77</td></tr>
+      <tr><td>Year 5 coupon R60</td><td class="r">49.32</td><td class="r">44.84</td><td class="r">42.78</td></tr>
+      <tr><td>Year 5 par R1,000</td><td class="r">821.93</td><td class="r">747.26</td><td class="r">712.99</td></tr>
+      <tr><td><b>Bond value</b></td><td class="r"><b>R1,089.04</b></td><td class="r"><b>R1,000.00</b></td><td class="r"><b>R958.00</b></td></tr>
+    </tbody>
+  </table>
+  <div class="card tight">
+    <div class="kv">
+      <div class="row"><span class="k">At 4%: N = 5; I/YR = 4; PMT = 60; FV = 1,000 → PV</span><span class="v">= −1,089.04 (premium)</span></div>
+      <div class="row"><span class="k">At 6%: N = 5; I/YR = 6; PMT = 60; FV = 1,000 → PV</span><span class="v">= −1,000.00 (par)</span></div>
+      <div class="row"><span class="k">At 7%: N = 5; I/YR = 7; PMT = 60; FV = 1,000 → PV</span><span class="v">= −958.00 (discount)</span></div>
+    </div>
+  </div>
+  <p>This shows the inverse price–yield relationship. When the discount rate is below the coupon rate the bond trades at a premium, when
+  they are equal it trades at par, and when the discount rate is above the coupon rate it trades at a discount.</p>
+
+  <h3 class="qn">2.21 &nbsp;A bond with a 10-year duration, but the investor plans to sell in 5 years to buy a house. What risk is he/she
+  taking?<span class="marks">(2)</span></h3>
+  <p>The investor is taking on <b>interest rate (price) risk</b>. Because the 5-year holding period is shorter than the bond’s 10-year
+  duration, the price effect outweighs the reinvestment effect. If interest rates rise before the sale, the bond’s price falls, and the
+  investor may have to sell at a capital loss and have less money for the house.</p>
+
+  <div class="foot"><span>Novia One · FMP <b>Module 8 — Financial Calculations</b></span><span>Workbook Answers · S. O’Brien</span></div>
+</section>
+
+<!-- ================= Q2.22–2.24 ================= -->
+<section class="sheet">
+  <div class="sec">Question 2 · continued</div>
+
+  <h3 class="qn">2.22 &nbsp;Duration of the bond in 2.10 (R82; R83.50 if rates fall 30bp; R80.75 if rates rise 30bp).<span class="marks">(3)</span></h3>
+  <p class="step">Effective duration = (V<sub>−</sub> − V<sub>+</sub>) ÷ (2 × V<sub>0</sub> × Δy) = (83.50 − 80.75) ÷ (2 × 82 × 0.003) = 2.75 ÷ 0.492 =
+  <b>5.59</b></p>
+
+  <h3 class="qn">2.23 &nbsp;Buy 100 shares at R40 on a 50% initial margin; price rises to R55. Percentage gain on the initial equity?<span class="marks">(5)</span></h3>
+  <p class="step">Purchase value = 100 × R40 = R4,000</p>
+  <p class="step">Initial equity (own money) = 50% × 4,000 = <b>R2,000</b> · Borrowed = R2,000</p>
+  <p class="step">Value at R55 = 100 × 55 = R5,500 · Gain = 5,500 − 4,000 = <b>R1,500</b></p>
+  <p class="step">% gain on initial equity = 1,500 ÷ 2,000 = <b>75%</b></p>
+  <p class="ans">Answer: A 75% gain on the initial equity, compared with 37.5% (15 ÷ 40) had the shares been bought for cash. The margin
+  doubles the return (1 ÷ 0.50 = 2 times leverage). Interest on the loan is ignored, as none is given.</p>
+
+  <h3 class="qn">2.24 &nbsp;200 shares at R18, sold after one year at R22; commission R0.40 a share; leverage ratio 3; dividend R0.60 a share;
+  call money rate 6%. One-year return?<span class="marks">(6)</span></h3>
+  <table>
+    <thead><tr><th>Step</th><th>Working</th><th class="r">Amount</th></tr></thead>
+    <tbody>
+      <tr><td>Total purchase price</td><td>200 × R18</td><td class="r">R3,600.00</td></tr>
+      <tr><td>Investor’s own equity</td><td>3,600 ÷ leverage ratio 3</td><td class="r">R1,200.00</td></tr>
+      <tr><td>Amount borrowed</td><td>3,600 − 1,200</td><td class="r">R2,400.00</td></tr>
+      <tr><td>Purchase commission (paid in cash)</td><td>200 × R0.40</td><td class="r">R80.00</td></tr>
+      <tr><td><b>Total initial investment</b></td><td>1,200 + 80</td><td class="r"><b>R1,280.00</b></td></tr>
+      <tr><td>Sale proceeds</td><td>200 × R22</td><td class="r">R4,400.00</td></tr>
+      <tr><td>Dividends received</td><td>200 × R0.60</td><td class="r">+R120.00</td></tr>
+      <tr><td>Repay the loan</td><td></td><td class="r">−R2,400.00</td></tr>
+      <tr><td>Margin interest</td><td>2,400 × 6%</td><td class="r">−R144.00</td></tr>
+      <tr><td><b>Remaining equity at year end</b></td><td>4,400 + 120 − 2,400 − 144</td><td class="r"><b>R1,976.00</b></td></tr>
+    </tbody>
+  </table>
+  <p class="step">One-year return = (Remaining equity − Initial investment) ÷ Initial investment = (1,976 − 1,280) ÷ 1,280 = 696 ÷ 1,280 =
+  <b>54.38%</b></p>
+  <p class="ans">Answer: The investor earns a one-year return of 54.38% on the money they put in.</p>
+
+  <div class="foot"><span>Novia One · FMP <b>Module 8 — Financial Calculations</b></span><span>Workbook Answers · S. O’Brien</span></div>
+</section>
+
+</body>
+</html>
