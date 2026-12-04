@@ -516,7 +516,9 @@ However, the share price has been falling since February, so she should first ch
 
 question("2.20", "Value of a R1000 par, 5-year, 6% annual coupon bond at a discount rate of 4% (show calculations)", "6")
 answer("""
-P=C/(1+r)^1+C/(1+r)^2+C/(1+r)^3+C/(1+r)^4+(C+F)/(1+r)^5
+P=C/(1+r)^1+C/(1+r)^2+C/(1+r)^3+C/(1+r)^4+C/(1+r)^5+F/(1+r)^5
+
+(each cash flow is discounted on its own line, then the present values are added)
 
 C=6%xR1000=R60
 F = R1 000
@@ -525,9 +527,15 @@ n=5years
 
 Therefore:
 
-P=60/(1.04)^1+60/(1.04)^2+60/(1.04)^3+60/(1.04)^4+1060/(1.04)^5
-P=57.6923+55.4734+53.3398+51.2883+871.2427
-P=1089.0364
+Year 1: coupon 60/(1.04)^1 = 57.6923
+Year 2: coupon 60/(1.04)^2 = 55.4734
+Year 3: coupon 60/(1.04)^3 = 53.3398
+Year 4: coupon 60/(1.04)^4 = 51.2883
+Year 5: coupon 60/(1.04)^5 = 49.3156
+Year 5: par 1000/(1.04)^5 = 821.9271
+
+P=57.6923+55.4734+53.3398+51.2883+49.3156+821.9271
+P=1089.0365
 P=R1 089.04
 
 Therefore at 4% the bond is worth R1 089.04 (premium, because the discount rate is below the 6% coupon)
@@ -539,9 +547,15 @@ r=6%(0.06)
 
 Therefore:
 
-P=60/(1.06)^1+60/(1.06)^2+60/(1.06)^3+60/(1.06)^4+1060/(1.06)^5
-P=56.6038+53.3998+50.3772+47.5256+792.0937
-P=1000.0000
+Year 1: coupon 60/(1.06)^1 = 56.6038
+Year 2: coupon 60/(1.06)^2 = 53.3998
+Year 3: coupon 60/(1.06)^3 = 50.3772
+Year 4: coupon 60/(1.06)^4 = 47.5256
+Year 5: coupon 60/(1.06)^5 = 44.8355
+Year 5: par 1000/(1.06)^5 = 747.2582
+
+P=56.6038+53.3998+50.3772+47.5256+44.8355+747.2582
+P=1000.0001
 P=R1 000.00
 
 Therefore at 6% the bond is worth R1 000.00 (par, because the discount rate equals the 6% coupon)
@@ -553,9 +567,15 @@ r=7%(0.07)
 
 Therefore:
 
-P=60/(1.07)^1+60/(1.07)^2+60/(1.07)^3+60/(1.07)^4+1060/(1.07)^5
-P=56.0748+52.4063+48.9779+45.7737+755.7654
-P=958.9980
+Year 1: coupon 60/(1.07)^1 = 56.0748
+Year 2: coupon 60/(1.07)^2 = 52.4063
+Year 3: coupon 60/(1.07)^3 = 48.9779
+Year 4: coupon 60/(1.07)^4 = 45.7737
+Year 5: coupon 60/(1.07)^5 = 42.7792
+Year 5: par 1000/(1.07)^5 = 712.9862
+
+P=56.0748+52.4063+48.9779+45.7737+42.7792+712.9862
+P=958.9981
 P=R959.00
 
 Therefore at 7% the bond is worth R959.00 (discount, because the discount rate is above the 6% coupon)
