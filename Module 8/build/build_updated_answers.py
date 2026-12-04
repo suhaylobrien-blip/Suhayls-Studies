@@ -55,7 +55,7 @@ heading("Updated Module 8 Answers")
 para("FMP Module 8 — Financial Calculations & Instrument Evaluations · S. O'Brien", size=9,
      color=RGBColor(0x59, 0x59, 0x59))
 para("Each answer below is in the same layout as 2.1–2.3. Copy the blue text straight into the "
-     "matching 'answer here' box. The grey line above each block is the question, for reference only. Calculator lines are for the HP10bII+: clear first (orange shift, C ALL), set P/YR=1, money paid out is negative. A minus sign on the answer only means cash going out; write the answer as a positive amount.",
+     "matching 'answer here' box. The grey line above each block is the question, for reference only.",
      size=9, italic=True, color=RGBColor(0x59, 0x59, 0x59), after=6)
 
 # ------------------------------------------------------------------ Q1 check
@@ -63,18 +63,18 @@ heading("QUESTION 1 — answer check [40]")
 para("All 40 ticks in your workbook were re-checked and are correct. For reference:", size=9,
      italic=True, color=RGBColor(0x59, 0x59, 0x59), after=4)
 q1 = [
-    ("1.1", "A", "R14 693", "N=5, I/YR=8, PV=-10000, PMT=0 -> FV=14 693.28"),
-    ("1.2", "B", "R11 171", "N=10, I/YR=6, FV=20000, PMT=0 -> PV=-11 167.90 (closest option)"),
+    ("1.1", "A", "R14 693", "FV=10000x(1.08)^5=R14 693.28"),
+    ("1.2", "B", "R11 171", "PV=20000/(1.06)^10=R11 167.90 (closest option)"),
     ("1.3", "C", "4.01%", "(1000000-980000)/1000000x365/182=4.01%"),
-    ("1.4", "C", "R1 079.85", "N=5, I/YR=8, PMT=100, FV=1000 -> PV=-1 079.85"),
+    ("1.4", "C", "R1 079.85", "PV of R100 coupons + R1 000 par at 8% for 5 years=R1 079.85"),
     ("1.5", "B", "12.5%", "ROA=1/8=12.5%"),
     ("1.6", "C", "20.0%", "ROE=1/5=20%"),
     ("1.7", "C", "10.0%", "(63-60+3)/60=10%"),
     ("1.8", "B", "264.4%", "Gain 37000x0.05=R1 850; margin 7%x39 960=R2 797.20; 66.1% x 4=264.6% (closest option)"),
     ("1.9", "C", "7.5%", "(0.5x10%)+(0.5x5%)=7.5%"),
     ("1.10", "B", "25%", "(10%-6%)/16%=0.25"),
-    ("1.11", "C", "R10 137.96", "P/YR=12: N=240, I/YR=10.5, PV=1000000, FV=0 -> PMT=-9 983.80; C is the study guide's answer and the closest option"),
-    ("1.12", "B", "R1.20 gain", "N=30, I/YR=3, PMT=2.5, FV=100 -> PV=-90.20; 91.40-90.20=R1.20"),
+    ("1.11", "C", "R10 137.96", "Study guide's worked answer (closest option)"),
+    ("1.12", "B", "R1.20 gain", "Value at 6% with 30 half-years left=90.20; 91.40-90.20=R1.20"),
     ("1.13", "C", "9.501%", "(1+0.0905x87/360)^(365/87)-1=9.501%"),
     ("1.14", "C", "10.53%", "5000/95000x360/180=10.53%"),
     ("1.15", "B or D", "0.15%", "0.5x120x(0.005)^2=0.0015=0.15% (B and D are the same answer)"),
@@ -82,11 +82,11 @@ q1 = [
     ("1.17", "A", "R40.49", "40x(1.05)^0.25=R40.49"),
     ("1.18", "B", "R106.18", "100xe^0.06=R106.18"),
     ("1.19", "A", "0.1438/0.1440", "1/6.9575 and 1/6.9525, sides swapped"),
-    ("1.20", "C", "R1.37 million", "CF0=-10, CF1=3 (x5 with Nj), I/YR=10 -> NPV=1.37 million"),
+    ("1.20", "C", "R1.37 million", "PV of R3m x 5 years at 10%=11.37m; 11.37-10=R1.37m"),
     ("1.21", "B", "1.25x", "10/8=1.25 times (asset turnover)"),
     ("1.22", "C", "24%", "8%x3.0=24%; no debt so ROE=ROA"),
     ("1.23", "C", "16.67%", "10%/(1-0.40)=16.67%"),
-    ("1.24", "C", "12%", "N=3, PV=-90.393, PMT=8, FV=100 -> I/YR=12"),
+    ("1.24", "C", "12%", "8/1.12+8/1.12^2+108/1.12^3=90.39"),
     ("1.25", "C", "0.6453", "0.62xe^(0.07-0.05)x2=0.6453"),
     ("1.26", "B", "0.03%", "0.5x68.33x(0.003)^2=0.0307%"),
     ("1.27", "B", "-2.7953%", "-9.42x0.003+0.000307=-2.7953%"),
@@ -94,7 +94,7 @@ q1 = [
     ("1.29", "C", "20%", "10/50=20%"),
     ("1.30", "C", "1.2", "12/10=1.2"),
     ("1.31", "C", "7.48%", "60/802.07=7.48%"),
-    ("1.32", "C", "R448.15", "P/YR=12: N=60, I/YR=8, PV=22102, FV=0 -> PMT=-448.15"),
+    ("1.32", "C", "R448.15", "R22 102 over 60 months at 8%/12=R448.15"),
     ("1.33", "C", "R5.75", "45.75-40=R5.75"),
     ("1.34", "B", "R1 and R5", "41-40=R1; 6-1=R5"),
     ("1.35", "B", "R7.70", "10.50-2.80=R7.70"),
@@ -142,14 +142,6 @@ FV=10000x(1+0.06)^18
 FV=10000x2.854339
 FV=R28 543.39
 
-Financial calculator (HP10bII+):
-P/YR=1, END mode
-N=18
-I/YR=6
-PV=-10000
-PMT=0
-Press FV = 28 543.39
-
 Therefore she will have R28 543.39 on her 18th Birthday
 """)
 
@@ -166,14 +158,6 @@ Therefore:
 PV=15000/(1+0.07)^20
 PV=15000/3.869684
 PV=R3 876.29
-
-Financial calculator (HP10bII+):
-P/YR=1, END mode
-N=20
-I/YR=7
-FV=15000
-PMT=0
-Press PV = -3 876.29
 
 Therefore Rudy will have to deposit R3 876.29 today.
 """)
@@ -192,14 +176,6 @@ FVA=100x[(1+0.0075)^180-1]/0.0075
 FVA=100x(3.838043-1)/0.0075
 FVA=100x378.4058
 FVA=R37 840.58
-
-Financial calculator (HP10bII+):
-P/YR=1, END mode
-N=180
-I/YR=0.75
-PV=0
-PMT=-100
-Press FV = 37 840.58
 
 Therefore the amount accumulated after 15 years will be R37 840.58
 """)
@@ -220,14 +196,6 @@ PV=R6 209.21
 
 Check: 6209.21x(1.10)^5 = R10 000.00
 
-Financial calculator (HP10bII+):
-P/YR=1, END mode
-N=5
-I/YR=10
-FV=10000
-PMT=0
-Press PV = -6 209.21
-
 Therefore the present value of the R10 000 is R6 209.21 today.
 """)
 
@@ -245,20 +213,12 @@ PV=140000/(1+0.14)^13
 PV=140000/5.492411
 PV=R25 489.71
 
-Financial calculator (HP10bII+):
-P/YR=1, END mode
-N=13
-I/YR=14
-FV=140000
-PMT=0
-Press PV = -25 489.71
-
 Therefore I must deposit R25 489.71 today.
 """)
 
 question("2.6", "Years for R136,000 to grow to R468,000 at 8%?", 2)
 answer("""
-FV=PVx(1+r)^n (solve for n)
+n=ln(FV/PV)/ln(1+r)
 
 PV = R136 000
 FV = R468 000
@@ -266,15 +226,10 @@ r=8%(0.08)
 
 Therefore:
 
-Financial calculator (HP10bII+):
-P/YR=1, END mode
-I/YR=8
-PV=-136000
-PMT=0
-FV=468000
-Press N = 16.06
-
-Check: 136000x(1.08)^16.06 ≈ R468 000
+n=ln(468000/136000)/ln(1+0.08)
+n=ln(3.441176)/ln(1.08)
+n=1.235813/0.076961
+n=16.06years
 
 Therefore it will take 16.06 years (about 16 years) for R136 000 to grow to R468 000.
 """)
@@ -295,14 +250,6 @@ r=1.092873-1
 r=0.092873
 r=9.29%
 
-Financial calculator (HP10bII+):
-P/YR=1, END mode
-N=14
-PV=-137000
-PMT=0
-FV=475000
-Press I/YR = 9.29
-
 Therefore R137 000 must be invested at 9.29% per year to grow to R475 000 in 14 years.
 """)
 
@@ -320,14 +267,6 @@ PMT=389000x0.14/[1-(1+0.14)^-25]
 PMT=54460/(1-0.037790)
 PMT=54460/0.962210
 PMT=R56 598.88
-
-Financial calculator (HP10bII+):
-P/YR=1, END mode
-N=25
-I/YR=14
-PV=389000
-FV=0
-Press PMT = -56 598.88
 
 Therefore the annual payments will be R56 598.88
 """)
@@ -359,14 +298,6 @@ Step 3: Total needed at retirement (year 33)
 FV=2520569.91+518419.88
 FV=R3 038 989.79
 
-Financial calculator (HP10bII+):
-Steps 1 to 3 in one go: BEGIN mode (orange shift, BEG/END)
-N=27
-I/YR=6
-PMT=180000
-FV=2500000
-Press PV = -3 038 989.79
-
 Step 4: Equal annual deposits at 12% (end of each year)
 
 PMT=FVxi/[(1+i)^n-1]
@@ -381,14 +312,6 @@ PMT=3038989.79x0.12/[(1+0.12)^33-1]
 PMT=364678.77/(42.091533-1)
 PMT=364678.77/41.091533
 PMT=R8 874.79
-
-Financial calculator (HP10bII+):
-Switch back to END mode (orange shift, BEG/END)
-N=33
-I/YR=12
-PV=0
-FV=3038989.79
-Press PMT = -8 874.79
 
 Therefore I must deposit R8 874.79 at the end of each year for the next 33 years.
 """)
@@ -531,14 +454,6 @@ P0=(990+11000)/(1+0.15)
 P0=11990/1.15
 P0=10 426.09
 
-Financial calculator (HP10bII+):
-P/YR=1, END mode
-N=1
-I/YR=15
-PMT=0
-FV=11990
-Press PV = -10 426.09
-
 Therefore the value of the stock is 10 426.09
 """)
 
@@ -558,14 +473,6 @@ P0=990/(1+0.15)^1+(1089+11500)/(1+0.15)^2
 P0=990/1.15+12589/1.3225
 P0=860.87+9519.09
 P0=10 379.96
-
-Financial calculator (HP10bII+):
-Cash flow (CF) keys:
-CF0=0
-CF1=990
-CF2=12589 (1089+11500)
-I/YR=15
-Press NPV (orange shift, PRC) = 10 379.96
 
 Therefore the value of the stock over a two-year holding period is 10 379.96
 """)
@@ -623,14 +530,6 @@ P=57.6923+55.4734+53.3398+51.2883+871.2427
 P=1089.0364
 P=R1 089.04
 
-Financial calculator (HP10bII+):
-P/YR=1, END mode
-N=5
-I/YR=4
-PMT=60
-FV=1000
-Press PV = -1 089.04
-
 Therefore at 4% the bond is worth R1 089.04 (premium, because the discount rate is below the 6% coupon)
 """)
 
@@ -645,11 +544,6 @@ P=56.6038+53.3998+50.3772+47.5256+792.0937
 P=1000.0000
 P=R1 000.00
 
-Financial calculator (HP10bII+):
-Keep N=5, PMT=60, FV=1000
-I/YR=6
-Press PV = -1 000.00
-
 Therefore at 6% the bond is worth R1 000.00 (par, because the discount rate equals the 6% coupon)
 """)
 
@@ -663,11 +557,6 @@ P=60/(1.07)^1+60/(1.07)^2+60/(1.07)^3+60/(1.07)^4+1060/(1.07)^5
 P=56.0748+52.4063+48.9779+45.7737+755.7654
 P=958.9980
 P=R959.00
-
-Financial calculator (HP10bII+):
-Keep N=5, PMT=60, FV=1000
-I/YR=7
-Press PV = -959.00
 
 Therefore at 7% the bond is worth R959.00 (discount, because the discount rate is above the 6% coupon)
 """)
